@@ -1,0 +1,162 @@
+{
+ "modo": "bandera",
+ "voz": "es-ES-AlvaroNeural",
+ "ritmo": "+6%",
+ "intro": "¡Solo el diez por ciento acierta las seis banderas!",
+ "outro": "¿Cuántas acertaste? ¡Escríbelo abajo y suscríbete!",
+ "musica": "monkeys-spinning-monkeys.mp3",
+ "rondas": [
+  {
+   "iso": "eg",
+   "pais": "Egipto",
+   "capital": "El Cairo",
+   "cont": "af",
+   "dif": 1,
+   "lat": 30.04,
+   "lon": 31.24,
+   "trampa": "Alejandría",
+   "bandera": "banderas/eg.svg",
+   "nivel": "FÁCIL",
+   "opciones": [
+    "Kenia",
+    "Egipto",
+    "Marruecos"
+   ],
+   "correcta": 1,
+   "pregunta": "¿De qué país es esta bandera?",
+   "respuesta": "¡Egipto!"
+  },
+  {
+   "iso": "fi",
+   "pais": "Finlandia",
+   "capital": "Helsinki",
+   "cont": "eu",
+   "dif": 2,
+   "lat": 60.17,
+   "lon": 24.94,
+   "trampa": "",
+   "bandera": "banderas/fi.svg",
+   "nivel": "MEDIO",
+   "opciones": [
+    "Países Bajos",
+    "Islandia",
+    "Finlandia"
+   ],
+   "correcta": 2,
+   "pregunta": "¿Y esta bandera?",
+   "respuesta": "¡Finlandia!"
+  },
+  {
+   "iso": "my",
+   "pais": "Malasia",
+   "capital": "Kuala Lumpur",
+   "cont": "as",
+   "dif": 3,
+   "lat": 3.14,
+   "lon": 101.69,
+   "trampa": "",
+   "bandera": "banderas/my.svg",
+   "nivel": "DIFÍCIL",
+   "opciones": [
+    "Indonesia",
+    "Malasia",
+    "Jordania"
+   ],
+   "correcta": 1,
+   "pregunta": "¿Esta cuál es?",
+   "respuesta": "¡Malasia!"
+  },
+  {
+   "iso": "ee",
+   "pais": "Estonia",
+   "capital": "Tallin",
+   "cont": "eu",
+   "dif": 4,
+   "lat": 59.44,
+   "lon": 24.75,
+   "trampa": "",
+   "bandera": "banderas/ee.svg",
+   "nivel": "MUY DIFÍCIL",
+   "opciones": [
+    "Serbia",
+    "Estonia",
+    "Albania"
+   ],
+   "correcta": 1,
+   "pregunta": "¿De qué país es esta?",
+   "respuesta": "¡Estonia!"
+  },
+  {
+   "iso": "tl",
+   "pais": "Timor Oriental",
+   "capital": "Dili",
+   "cont": "as",
+   "dif": 5,
+   "lat": -8.56,
+   "lon": 125.57,
+   "trampa": "",
+   "bandera": "banderas/tl.svg",
+   "nivel": "EXPERTO",
+   "opciones": [
+    "Tayikistán",
+    "Mongolia",
+    "Timor Oriental"
+   ],
+   "correcta": 2,
+   "pregunta": "¿Y esta?",
+   "respuesta": "¡Timor Oriental!"
+  },
+  {
+   "iso": "tg",
+   "pais": "Togo",
+   "capital": "Lomé",
+   "cont": "af",
+   "dif": 5,
+   "lat": 6.13,
+   "lon": 1.22,
+   "trampa": "",
+   "bandera": "banderas/tg.svg",
+   "nivel": "IMPOSIBLE",
+   "opciones": [
+    "República Centroafricana",
+    "Zimbabue",
+    "Togo"
+   ],
+   "correcta": 2,
+   "pregunta": "¡Imposible! ¿Y esta?",
+   "respuesta": "¡Togo!"
+  }
+ ],
+ "claves": [
+  "bandera:eg",
+  "bandera:fi",
+  "bandera:my",
+  "bandera:ee",
+  "bandera:tl",
+  "bandera:tg"
+ ],
+ "youtube": {
+  "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
+  "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. Egipto → El Cairo\n2. Finlandia → Helsinki\n3. Malasia → Kuala Lumpur\n4. Estonia → Tallin\n5. Timor Oriental → Dili\n6. Togo → Lomé\n\n#banderas #geografia #quiz #shorts\n\nMúsica: «Monkeys Spinning Monkeys» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nBanderas: flag-icons (MIT). Mapa: Natural Earth (dominio público).",
+  "etiquetas": [
+   "banderas del mundo",
+   "quiz de banderas",
+   "adivina la bandera",
+   "banderas",
+   "geografía",
+   "quiz",
+   "trivia",
+   "países del mundo",
+   "mundo quiz",
+   "cultura general",
+   "preguntas y respuestas",
+   "test de geografía",
+   "egipto",
+   "finlandia",
+   "malasia",
+   "estonia",
+   "timor oriental",
+   "togo"
+  ]
+ }
+}
