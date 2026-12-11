@@ -3,6 +3,7 @@
 # La tarea diaria NO hace nada mientras quiz/config.json tenga "activa": false.
 name: Fabrica Mundo Quiz
 
+# (11/12) Reescrito para que GitHub registre de nuevo las horas: el 11/12 no lanzó ninguna tarea programada en este repo nuevo.
 on:
   schedule:
     # GitHub a veces se salta horas programadas (pasó el 09/12): se dan 4 oportunidades al día y,

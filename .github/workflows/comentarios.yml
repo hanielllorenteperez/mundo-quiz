@@ -4,6 +4,7 @@
 #  al llegar ese push -> Actions publica las respuestas (máx. 7/día) y avisa a Haniel con un Issue
 name: Comentarios
 
+# (11/12) Reescrito para que GitHub registre de nuevo las horas.
 on:
   schedule:
     - cron: "30 11 * * *"

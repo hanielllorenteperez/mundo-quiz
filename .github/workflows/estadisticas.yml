@@ -2,6 +2,7 @@
 # → estadisticas/videos.json, que Hiam enseña en Agentes › Mundo Quiz
 name: Estadisticas quiz
 
+# (11/12) Reescrito para que GitHub registre de nuevo las horas.
 on:
   schedule:
     - cron: "40 */3 * * *"
