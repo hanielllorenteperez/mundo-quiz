@@ -1,12 +1,48 @@
 {
  "ciclo": 1,
  "usadas": [
+  "bandera:bn",
+  "bandera:cd",
+  "bandera:cv",
+  "bandera:dm",
+  "bandera:dz",
+  "bandera:gh",
+  "bandera:gt",
+  "bandera:lu",
+  "bandera:mc",
+  "bandera:md",
+  "bandera:mh",
+  "bandera:mv",
+  "bandera:mx",
+  "bandera:no",
+  "bandera:pk",
+  "bandera:si",
+  "bandera:sv",
+  "bandera:tj",
+  "capital:at",
+  "capital:bh",
+  "capital:bt",
+  "capital:cm",
   "capital:cn",
+  "capital:cu",
+  "capital:de",
   "capital:ee",
+  "capital:ga",
+  "capital:hn",
+  "capital:ie",
+  "capital:jp",
   "capital:kz",
   "capital:ma",
+  "capital:mt",
   "capital:mu",
-  "capital:qa"
+  "capital:my",
+  "capital:np",
+  "capital:nz",
+  "capital:pw",
+  "capital:qa",
+  "capital:sr",
+  "capital:tj",
+  "capital:vu"
  ],
  "shorts": [
   {
@@ -25,6 +61,108 @@
    "url": "https://youtube.com/shorts/A0VOdvIPFrs",
    "modo": "privado",
    "publica": null
+  },
+  {
+   "nombre": "m20261211-1526-1",
+   "fecha": "2026-12-11T16:04:00.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "El Salvador",
+    "Luxemburgo",
+    "Ghana",
+    "Eslovenia",
+    "Tayikistán",
+    "Cabo Verde"
+   ],
+   "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
+   "url": "https://youtube.com/shorts/0G73QlvRF2M",
+   "modo": "programado",
+   "publica": "2026-12-11T16:30:00.000Z"
+  },
+  {
+   "nombre": "m20261211-1526-2",
+   "fecha": "2026-12-11T16:04:03.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Japón",
+    "Austria",
+    "Malasia",
+    "Camerún",
+    "Palaos",
+    "Baréin"
+   ],
+   "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
+   "url": "https://youtube.com/shorts/dyLKrNj9BkE",
+   "modo": "programado",
+   "publica": "2026-12-11T19:30:00.000Z"
+  },
+  {
+   "nombre": "m20261211-1526-3",
+   "fecha": "2026-12-11T16:04:07.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Guatemala",
+    "Mónaco",
+    "RD del Congo",
+    "Maldivas",
+    "Dominica",
+    "Moldavia"
+   ],
+   "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
+   "url": "https://youtube.com/shorts/AAQOIZwuUIY",
+   "modo": "programado",
+   "publica": "2026-12-11T22:30:00.000Z"
+  },
+  {
+   "nombre": "m20261211-1526-4",
+   "fecha": "2026-12-11T16:04:10.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Cuba",
+    "Irlanda",
+    "Nueva Zelanda",
+    "Gabón",
+    "Vanuatu",
+    "Bután"
+   ],
+   "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts",
+   "url": "https://youtube.com/shorts/OjWRviurNo4",
+   "modo": "programado",
+   "publica": "2026-12-12T00:30:00.000Z"
+  },
+  {
+   "nombre": "m20261211-1526-5",
+   "fecha": "2026-12-11T16:04:13.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "México",
+    "Noruega",
+    "Argelia",
+    "Pakistán",
+    "Islas Marshall",
+    "Brunéi"
+   ],
+   "titulo": "¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts",
+   "url": "https://youtube.com/shorts/KfUNHiNO_6c",
+   "modo": "programado",
+   "publica": "2026-12-12T02:30:00.000Z"
+  },
+  {
+   "nombre": "m20261211-1526-6",
+   "fecha": "2026-12-11T16:04:18.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Alemania",
+    "Honduras",
+    "Nepal",
+    "Malta",
+    "Surinam",
+    "Tayikistán"
+   ],
+   "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
+   "url": "https://youtube.com/shorts/WUJuA5VqH-c",
+   "modo": "programado",
+   "publica": "2026-12-12T13:30:00.000Z"
   }
  ]
 }

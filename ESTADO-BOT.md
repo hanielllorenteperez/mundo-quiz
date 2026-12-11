@@ -5,3 +5,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-11 05:41 UTC · pedidos 1 · montados 1 · subida: privado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/48721327074)
 - ¿Capital de Estonia? 🤔 6 capitales en 3 segundos #shorts → https://youtube.com/shorts/A0VOdvIPFrs (PRIVADO)
+
+### 2026-12-11 16:04 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/48813506717)
+- ¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/0G73QlvRF2M (público el 2026-12-11T16:30:00.000Z UTC)
+- Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/dyLKrNj9BkE (público el 2026-12-11T19:30:00.000Z UTC)
+- Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/AAQOIZwuUIY (público el 2026-12-11T22:30:00.000Z UTC)
+- ¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/OjWRviurNo4 (público el 2026-12-12T00:30:00.000Z UTC)
+- ¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts → https://youtube.com/shorts/KfUNHiNO_6c (público el 2026-12-12T02:30:00.000Z UTC)
+- Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/WUJuA5VqH-c (público el 2026-12-12T13:30:00.000Z UTC)
