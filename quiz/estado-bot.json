@@ -1,5 +1,30 @@
 {
  "ciclo": 1,
- "usadas": [],
- "shorts": []
+ "usadas": [
+  "capital:cn",
+  "capital:ee",
+  "capital:kz",
+  "capital:ma",
+  "capital:mu",
+  "capital:qa"
+ ],
+ "shorts": [
+  {
+   "nombre": "m20261211-0532-1",
+   "fecha": "2026-12-11T05:41:33.000Z",
+   "tema": "capital",
+   "palabras": [
+    "China",
+    "Marruecos",
+    "Catar",
+    "Estonia",
+    "Kazajistán",
+    "Mauricio"
+   ],
+   "titulo": "¿Capital de Estonia? 🤔 6 capitales en 3 segundos #shorts",
+   "url": "https://youtube.com/shorts/A0VOdvIPFrs",
+   "modo": "privado",
+   "publica": null
+  }
+ ]
 }
