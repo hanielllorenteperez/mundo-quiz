@@ -18,3 +18,6 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/PIXwETCI6IM (público el 2026-12-12T16:30:00.000Z UTC)
 - ¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/H1_hIVEYUXA (público el 2026-12-12T19:30:00.000Z UTC)
 - Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/38nnpqViSic (público el 2026-12-12T22:30:00.000Z UTC)
+
+### 2026-12-12 04:31 UTC · pedidos 3 · montados 3 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/48929089545)
+- (nada subido)
