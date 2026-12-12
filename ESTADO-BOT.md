@@ -21,3 +21,8 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-12 04:31 UTC · pedidos 3 · montados 3 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/48929089545)
 - (nada subido)
+
+### 2026-12-12 07:52 UTC · pedidos 3 · montados 3 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/48947666572)
+- Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/NnEt_WMNVrA (público el 2026-12-13T00:30:00.000Z UTC)
+- ¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/djzZgSFKQlg (público el 2026-12-13T02:30:00.000Z UTC)
+- ¿Sabes la capital de San Cristóbal y Nieves? 🌍 Solo el 10% acierta las 6 #shorts → https://youtube.com/shorts/b3cTmUYvm64 (público el 2026-12-13T13:30:00.000Z UTC)
