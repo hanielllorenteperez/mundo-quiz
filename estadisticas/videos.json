@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-12T00:27:38Z",
+ "leido": "2026-12-12T15:04:28Z",
  "canal": {
   "nombre": "Mundo Quiz",
-  "suscriptores": 8,
+  "suscriptores": 10,
   "suscriptores_ocultos": false,
-  "vistas": 0,
-  "videos": 3
+  "vistas": 1994,
+  "videos": 6
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -19,17 +19,17 @@
   "0G73QlvRF2M": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1135,
-   "likes": 16,
+   "vistas": 1376,
+   "likes": 17,
    "comentarios": 0,
    "ultimos": []
   },
   "dyLKrNj9BkE": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1161,
-   "likes": 21,
-   "comentarios": 1,
+   "vistas": 1287,
+   "likes": 23,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@liliaaguilar7484",
@@ -37,26 +37,35 @@
      "likes": 0,
      "fecha": "2026-12-11T21:37:59Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Muy bien, casi perfecto! La capital de Austria es Viena. 🌍"
     }
    ]
   },
   "AAQOIZwuUIY": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 476,
-   "likes": 6,
-   "comentarios": 2,
+   "vistas": 1190,
+   "likes": 12,
+   "comentarios": 6,
    "ultimos": [
+    {
+     "autor": "@CHRISTIANVILLALOBOS-h9h",
+     "texto": "Yo lo ize alazar y le atina a todass😅😅😅",
+     "likes": 0,
+     "fecha": "2026-12-12T00:38:40Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Pues qué buen ojo (o qué suerte)! 😄 ¡6/6!"
+    },
     {
      "autor": "@DanteConstantinoAbdusetir",
      "texto": "Cómo que imposible Moldavia? Cualquiera te la dice",
      "likes": 0,
      "fecha": "2026-12-11T23:38:51Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Tú sí que sabes! 😄 Para mucha gente es de las más difíciles."
     },
     {
      "autor": "@Emmanuelgomezp8w",
@@ -64,12 +73,73 @@
      "likes": 1,
      "fecha": "2026-12-11T23:34:44Z",
      "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡6/6, eres un genio de la geografía! 🌍"
+    }
+   ]
+  },
+  "OjWRviurNo4": {
+   "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts",
+   "visible": "public",
+   "vistas": 1204,
+   "likes": 13,
+   "comentarios": 4,
+   "ultimos": [
+    {
+     "autor": "@NoefranVillavicencio",
+     "texto": "Dos malas pero todas las huce de suerte",
+     "likes": 0,
+     "fecha": "2026-12-12T03:44:32Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Esa suerte también cuenta! 😄 Seguro que la próxima sacas más."
+    },
+    {
+     "autor": "@GabiRivera-h9q",
+     "texto": "Sólo dos malas",
+     "likes": 0,
+     "fecha": "2026-12-12T03:40:38Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Solo dos fallos, muy buen resultado! 🌍"
+    }
+   ]
+  },
+  "KfUNHiNO_6c": {
+   "titulo": "¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts",
+   "visible": "public",
+   "vistas": 978,
+   "likes": 12,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@dan2673sa",
+     "texto": "La primera es b",
+     "likes": 0,
+     "fecha": "2026-12-12T03:34:21Z",
+     "nuestro": false,
      "respondido": false,
      "respuesta": ""
     }
    ]
   },
-  "OjWRviurNo4": {
+  "WUJuA5VqH-c": {
+   "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
+   "visible": "public",
+   "vistas": 490,
+   "likes": 6,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "PIXwETCI6IM": {
+   "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "H1_hIVEYUXA": {
    "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts",
    "visible": "private",
    "vistas": 0,
@@ -77,16 +147,32 @@
    "comentarios": 0,
    "ultimos": []
   },
-  "KfUNHiNO_6c": {
-   "titulo": "¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts",
+  "38nnpqViSic": {
+   "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
-  "WUJuA5VqH-c": {
+  "NnEt_WMNVrA": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "djzZgSFKQlg": {
+   "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "b3cTmUYvm64": {
+   "titulo": "¿Sabes la capital de San Cristóbal y Nieves? 🌍 Solo el 10% acierta las 6 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
