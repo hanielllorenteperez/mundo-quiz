@@ -89,11 +89,13 @@ def parecida(a, b):
 
 
 # ---------- elegir ----------
-def elegir_paises(paises, usadas, modo, rnd):
+def elegir_paises(paises, usadas, modo, rnd, cont=None):
     """6 países (dificultad 1,2,3,4,5,5), sin repetir los ya usados en este tipo de Short."""
     elegidos = []
     for dif in DIFICULTADES:
-        pool = [p for p in paises if p["dif"] == dif and p not in elegidos]
+        pool = [p for p in paises if p["dif"] == dif and p not in elegidos and (not cont or p["cont"] == cont)]
+        if not pool:   # tema de un continente sin ese nivel: cualquiera del continente
+            pool = [p for p in paises if p not in elegidos and (not cont or p["cont"] == cont)]
         libres = [p for p in pool if f"{modo}:{p['iso']}" not in usadas]
         if not libres:  # se gastó este nivel: otra vuelta solo para él
             for p in pool:
@@ -140,24 +142,41 @@ def opciones(p, paises, modo, rnd):
     return todas, todas.index(buena)
 
 
-def textos(modo, rondas, rnd):
+def sin_repetir(opciones, previos, rnd):
+    """Un título que no se haya usado en los últimos 60 Shorts (ni en esta tanda)."""
+    libres = [t for t in opciones if t not in previos]
+    t = rnd.choice(libres or opciones)
+    previos.add(t)
+    return t
+
+
+CONTINENTES = {"eu": "Europa", "sa": "Sudamérica", "as": "Asia", "af": "África", "na": "Norteamérica y el Caribe"}
+
+
+def textos(modo, rondas, rnd, previos=None, formato="opciones", cont=None):
+    previos = set() if previos is None else previos
+    cosa = "capitales" if modo == "capital" else "banderas"
+    lugar = CONTINENTES.get(cont)
     if modo == "capital":
-        intro = rnd.choice([
-            "¡Solo el diez por ciento acierta las seis capitales!",
-            "Seis capitales, de fácil a imposible. ¡Vamos!",
-            "¿Cuántas capitales te sabes? ¡Tres segundos cada una!",
-        ])
+        intro = rnd.choice(["Seis capitales, de fácil a imposible. ¡Vamos!",
+                            "¿Cuántas capitales te sabes? ¡Tres segundos cada una!",
+                            "Ponte a prueba: seis países y sus capitales.",
+                            "La primera es regalo. La última, casi nadie. ¡Capitales!",
+                            "Reto de capitales. ¡Apunta tus aciertos!"])
     else:
-        intro = rnd.choice([
-            "¡Solo el diez por ciento acierta las seis banderas!",
-            "Seis banderas, de fácil a imposible. ¡Vamos!",
-            "¿Reconoces estas banderas? ¡Tres segundos cada una!",
-        ])
-    outro = rnd.choice([
-        "¿Cuántas acertaste? ¡Escríbelo abajo y suscríbete!",
-        "¿Cuántas sabías? ¡Cuéntamelo y suscríbete para más!",
-        "¿Cuántas has acertado? ¡Comenta y suscríbete!",
-    ])
+        intro = rnd.choice(["Seis banderas, de fácil a imposible. ¡Vamos!",
+                            "¿Reconoces estas banderas? ¡Tres segundos cada una!",
+                            "Mira bien los colores. ¿De qué país son?",
+                            "La primera es regalo. La última, casi nadie. ¡Banderas!",
+                            "Reto de banderas. ¡Apunta tus aciertos!"])
+    if lugar:
+        intro = f"Hoy toca {lugar}. ¡Seis {cosa}, de fácil a difícil!"
+    if formato == "abierto":
+        intro = f"Modo difícil: hoy sin opciones. ¡Seis {cosa}" + (f" de {lugar}!" if lugar else "!")
+    outro = rnd.choice(["¿Cuántas acertaste? ¡Escríbelo abajo y suscríbete!",
+                        "¿Cuántas sabías? ¡Cuéntamelo y suscríbete para más!",
+                        "¿Cuál te costó más? ¡Te leo en los comentarios!",
+                        "Deja tu puntuación abajo y vuelve por el siguiente reto."])
     for i, r in enumerate(rondas):
         if modo == "capital":
             base = f"¿Capital de {r['pais']}?"
@@ -175,29 +194,49 @@ def textos(modo, rondas, rnd):
             else:
                 r["pregunta"] = rnd.choice(["¿Y esta bandera?", "¿De qué país es esta?", "¿Y esta?", "¿Esta cuál es?"])
             r["respuesta"] = f"¡{r['pais']}!"
-    p0, ultima = rondas[0], rondas[-1]
+    ultima = rondas[-1]
+    n3, n4 = rondas[2]["pais"], rondas[3]["pais"]
     if modo == "capital":
-        titulo = rnd.choice([
-            f"¿Sabes la capital de {ultima['pais']}? 🌍 Solo el 10% acierta las 6",
-            "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas?",
-            f"¿Capital de {rondas[3]['pais']}? 🤔 6 capitales en 3 segundos",
-            "¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos",
-        ])
+        titulos = [f"¿Sabes la capital de {ultima['pais']}? 🌍 6 capitales",
+                   "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas?",
+                   f"¿Capital de {n4}? 🤔 Tienes 3 segundos",
+                   "¿Cuántas capitales del mundo te sabes? 🌍",
+                   f"¿Y la capital de {n3}? 🗺️ Reto de geografía",
+                   f"Casi nadie sabe la capital de {ultima['pais']} 🤯",
+                   "6 capitales, 3 segundos cada una ⏱️",
+                   "Examen de geografía: capitales del mundo 📝",
+                   f"De {rondas[0]['pais']} a {ultima['pais']}: ¿sabes sus capitales? 🌎",
+                   "Si aciertas las 6 capitales, sabes mucho 🧠",
+                   f"Capitales: ¿llegas hasta {ultima['pais']}? 🏁"]
+        if lugar:
+            titulos = [f"Capitales de {lugar} 🌍 ¿Cuántas te sabes?", f"Reto {lugar}: 6 capitales en 3 segundos ⏱️",
+                       f"¿Conoces las capitales de {lugar}? 🗺️", f"Especial {lugar}: ¿sabes la capital de {n4}? 🤔"]
         tags_extra = ["capitales del mundo", "quiz de capitales", "adivina la capital", "capitales"]
         hashtags = "#capitales #geografia #quiz #shorts"
     else:
-        titulo = rnd.choice([
-            "¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6",
-            "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas?",
-            "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos",
-            "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última?",
-        ])
+        titulos = ["¿De qué país es esta bandera? 🌍 6 retos",
+                   "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas?",
+                   "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos",
+                   "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última?",
+                   "La última bandera casi nadie la sabe 🤯",
+                   "¿Cuántas banderas del mundo conoces? 🚩",
+                   "Examen de banderas 📝 ¿Apruebas?",
+                   "Si aciertas las 6 banderas, sabes mucho 🧠",
+                   "6 banderas, 6 países, 3 segundos ⏱️",
+                   "¿Ojo de experto? Adivina las banderas 👀",
+                   "Banderas que confunden 🏳️ ¿Cuántas sabes?"]
+        if lugar:
+            titulos = [f"Banderas de {lugar} 🌍 ¿Cuántas reconoces?", f"Reto {lugar}: 6 banderas en 3 segundos ⏱️",
+                       f"¿Te sabes las banderas de {lugar}? 🚩", f"Especial {lugar}: adivina la bandera 🗺️"]
         tags_extra = ["banderas del mundo", "quiz de banderas", "adivina la bandera", "banderas"]
         hashtags = "#banderas #geografia #quiz #shorts"
+    if formato == "abierto":
+        titulos = [f"{t} (sin opciones)" for t in titulos]
+    titulo = sin_repetir(titulos, previos, rnd)
     titulo = (titulo + " #shorts")[:100]
     lista = "\n".join(f"{i + 1}. {r['pais']} → {r['capital']}" for i, r in enumerate(rondas))
     descripcion = (
-        "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\n"
+        rnd.choice(["¿Cuántas acertaste? 👇 Escríbelo en los comentarios.", "¿Cuál fue la más difícil? 👇 Cuéntamelo abajo.", "Deja tu puntuación del 0 al 6 👇"]) + "\n\n"
         f"Respuestas:\n{lista}\n\n"
         f"{hashtags}\n\n"
         f"Música: «{MUSICA[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\n"
@@ -219,9 +258,13 @@ def preparar(cuantos, modo_fijo=None):
     rnd = random.Random(ahora.timestamp())
     hechos = []
     n_previos = len(estado["shorts"])
+    previos = {s.get("titulo", "").replace(" #shorts", "") for s in estado["shorts"][-60:]}
     for k in range(1, cuantos + 1):
         modo = modo_fijo or ("capital" if (n_previos + k) % 2 == 1 else "bandera")
-        elegidos = elegir_paises(paises, usadas, modo, rnd)
+        n = n_previos + k - 1
+        formato = "abierto" if n % 4 == 3 else "opciones"          # 1 de cada 4 sin opciones
+        cont = rnd.choice(list(CONTINENTES)) if n % 5 == 4 else None   # 1 de cada 5 de un solo continente
+        elegidos = elegir_paises(paises, usadas, modo, rnd, cont)
         rondas = []
         for i, p in enumerate(elegidos):
             bandera = conseguir_bandera(p["iso"])
@@ -233,10 +276,11 @@ def preparar(cuantos, modo_fijo=None):
         if len(rondas) < 6:
             print("  ⚠ faltan banderas; se salta este Short")
             continue
-        intro, outro, titulo, desc, etiq = textos(modo, rondas, rnd)
+        intro, outro, titulo, desc, etiq = textos(modo, rondas, rnd, previos, formato, cont)
         nombre = f"m{ahora:%Y%m%d-%H%M}-{k}"
         receta = {
-            "modo": modo, "voz": VOZ, "ritmo": RITMO, "intro": intro, "outro": outro, "musica": MUSICA[0],
+            "modo": modo, "formato": formato, "estilo": n % 3, "voz": VOZ,
+            "gancho": "¡SIN opciones!" if formato == "abierto" else (f"Especial {CONTINENTES[cont]}" if cont else rnd.choice(["¿Llegas a la 6?", "¿Cuántas sacas?", "3 segundos cada una", "¿Puedes con la última?"])), "ritmo": RITMO, "intro": intro, "outro": outro, "musica": MUSICA[0],
             "rondas": rondas,
             "claves": [f"{modo}:{r['iso']}" for r in rondas],
             "youtube": {"titulo": titulo, "descripcion": desc, "etiquetas": etiq},

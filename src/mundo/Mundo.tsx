@@ -21,7 +21,7 @@ type Ronda = {
   opciones: string[]; correcta: number; trampa: string;
 };
 export type MundoDatos = {
-  receta: { modo: "capital" | "bandera"; musica: string; rondas: Ronda[] };
+  receta: { modo: "capital" | "bandera"; musica: string; rondas: Ronda[]; formato?: string; gancho?: string; estilo?: number };
   carpeta: string;
   intro: number;
   outro: number;
@@ -370,9 +370,11 @@ const RondaV: React.FC<{ d: MundoDatos; i: number; t: ReturnType<typeof tiempos>
       <div style={{ position: "absolute", top: 1130, width: 820, left: 30, opacity: interpolate(f, [s(0.3), s(0.6)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
         <Texto size={cabe(pregunta, 60, 800, true)} borde={7}>{pregunta}</Texto>
       </div>
-      {r.opciones.map((o, k) => <Opcion key={k} txt={o} letra={"ABC"[k]} i={k} f={f} t={t} buena={k === r.correcta} />)}
+      {d.receta.formato === "abierto" ? (
+        <Texto size={rev ? cabe(r.opciones[r.correcta], 100, 900) : 84} borde={8} color={rev ? "#ffd23f" : "#fff"} style={{ position: "absolute", top: 1340, width: 1080 }}>{rev ? r.opciones[r.correcta] : "¿Lo sabes?"}</Texto>
+      ) : r.opciones.map((o, k) => <Opcion key={k} txt={o} letra={"ABC"[k]} i={k} f={f} t={t} buena={k === r.correcta} />)}
       <Cuenta f={f} t={t} />
-      <Confeti desde={t.revela} x={480} y={1290 + r.correcta * 132} />
+      <Confeti desde={t.revela} x={480} y={d.receta.formato === "abierto" ? 1400 : 1290 + r.correcta * 132} />
       <Sequence from={0} durationInFrames={s(0.3)}><Audio src={staticFile(`${d.carpeta}/pop.wav`)} volume={0.6} /></Sequence>
       <Sequence from={t.q}><Audio src={staticFile(`${d.carpeta}/q${i + 1}.mp3`)} /></Sequence>
       {[0, 1, 2].map((k) => (
@@ -435,7 +437,7 @@ const Inicio: React.FC<{ d: MundoDatos }> = ({ d }) => {
       </div>
       <div style={{ position: "absolute", top: 1290, width: 1080, display: "flex", justifyContent: "center", transform: `scale(${spring({ frame: f - 16, fps: FPS, config: { damping: 8 } }) * (1 + 0.05 * Math.sin(f / 4))}) rotate(-3deg)` }}>
         <div style={{ background: "#ff3b5c", border: `8px solid ${TINTA}`, borderRadius: 30, padding: "10px 40px", boxShadow: `0 10px 0 ${TINTA}` }}>
-          <Texto size={58} borde={5}>¡Solo el 10% acierta las 6!</Texto>
+          <Texto size={58} borde={5}>{d.receta.gancho || "¿Llegas a la 6?"}</Texto>
         </div>
       </div>
       <PaloExplorador x={890} y={1760} t={0.55} pose={POSES.saluda} habla={f < s(d.intro)} />
