@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-13T06:25:02Z",
+ "leido": "2026-12-13T22:13:55Z",
  "canal": {
   "nombre": "Mundo Quiz",
-  "suscriptores": 13,
+  "suscriptores": 14,
   "suscriptores_ocultos": false,
-  "vistas": 7677,
-  "videos": 11
+  "vistas": 8882,
+  "videos": 14
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -19,7 +19,7 @@
   "0G73QlvRF2M": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1515,
+   "vistas": 1591,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -27,9 +27,9 @@
   "dyLKrNj9BkE": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1492,
+   "vistas": 1512,
    "likes": 24,
-   "comentarios": 3,
+   "comentarios": 4,
    "ultimos": [
     {
      "autor": "@katerineperez6510",
@@ -37,8 +37,8 @@
      "likes": 0,
      "fecha": "2026-12-12T19:23:51Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Ánimo! Ese quiz tenía capitales difíciles, ¡a la próxima sacas más! 😄"
     },
     {
      "autor": "@liliaaguilar7484",
@@ -54,7 +54,7 @@
   "AAQOIZwuUIY": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1272,
+   "vistas": 1295,
    "likes": 13,
    "comentarios": 6,
    "ultimos": [
@@ -90,7 +90,7 @@
   "OjWRviurNo4": {
    "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1233,
+   "vistas": 1235,
    "likes": 13,
    "comentarios": 4,
    "ultimos": [
@@ -117,7 +117,7 @@
   "KfUNHiNO_6c": {
    "titulo": "¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts",
    "visible": "public",
-   "vistas": 980,
+   "vistas": 981,
    "likes": 12,
    "comentarios": 1,
    "ultimos": [
@@ -135,7 +135,7 @@
   "WUJuA5VqH-c": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1269,
+   "vistas": 1302,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -143,7 +143,7 @@
   "PIXwETCI6IM": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -159,7 +159,7 @@
   "38nnpqViSic": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -167,9 +167,9 @@
   "NnEt_WMNVrA": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1051,
+   "vistas": 1079,
    "likes": 10,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@JesusGarcia-e5y7q",
@@ -177,39 +177,39 @@
      "likes": 0,
      "fecha": "2026-12-13T02:49:52Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Casi! La próxima seguro que caen todas. 🌍"
     }
    ]
   },
   "djzZgSFKQlg": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "b3cTmUYvm64": {
    "titulo": "¿Sabes la capital de San Cristóbal y Nieves? 🌍 Solo el 10% acierta las 6 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 1159,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   },
   "LJ77mz1qAWc": {
    "titulo": "¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "8_IApyCswDU": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
