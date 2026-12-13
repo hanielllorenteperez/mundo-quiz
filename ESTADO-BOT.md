@@ -26,3 +26,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/NnEt_WMNVrA (público el 2026-12-13T00:30:00.000Z UTC)
 - ¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/djzZgSFKQlg (público el 2026-12-13T02:30:00.000Z UTC)
 - ¿Sabes la capital de San Cristóbal y Nieves? 🌍 Solo el 10% acierta las 6 #shorts → https://youtube.com/shorts/b3cTmUYvm64 (público el 2026-12-13T13:30:00.000Z UTC)
+
+### 2026-12-13 00:59 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49046047352)
+- ¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts → https://youtube.com/shorts/LJ77mz1qAWc (público el 2026-12-13T16:30:00.000Z UTC)
+- Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/8_IApyCswDU (público el 2026-12-13T19:30:00.000Z UTC)
+- ¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts → https://youtube.com/shorts/onzSuqc-TI0 (público el 2026-12-13T22:30:00.000Z UTC)
+- ¿Capital de Maldivas? 🤔 6 capitales en 3 segundos #shorts → https://youtube.com/shorts/gs7CRKXLKEo (público el 2026-12-14T00:30:00.000Z UTC)
+- Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/xiVHYy_Tv1A (público el 2026-12-14T02:30:00.000Z UTC)
+- ¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/FMU2qQbl7Gw (público el 2026-12-14T13:30:00.000Z UTC)
