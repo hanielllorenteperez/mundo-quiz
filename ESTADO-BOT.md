@@ -34,3 +34,6 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Capital de Maldivas? 🤔 6 capitales en 3 segundos #shorts → https://youtube.com/shorts/gs7CRKXLKEo (público el 2026-12-14T00:30:00.000Z UTC)
 - Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/xiVHYy_Tv1A (público el 2026-12-14T02:30:00.000Z UTC)
 - ¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/FMU2qQbl7Gw (público el 2026-12-14T13:30:00.000Z UTC)
+
+### 2026-12-13 14:32 UTC · pedidos 4 · montados 0 · subida: no · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49122010176)
+- (nada subido)
