@@ -1,15 +1,9 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "responder": [
-  {"id": "Ugw7uSCcuwmJOxI1R114AaABAg", "texto": "¡6/6, eres un genio de la geografía! 🌍"},
-  {"id": "UgzxxaH07NDESvFCj5R4AaABAg", "texto": "¡Esa suerte también cuenta! 😄 Seguro que la próxima sacas más."},
-  {"id": "Ugw3X54ABv93AlJnrsR4AaABAg", "texto": "¡Solo dos fallos, muy buen resultado! 🌍"},
-  {"id": "UgxYyfkCotTUXzy2FYh4AaABAg", "texto": "¡Pues qué buen ojo (o qué suerte)! 😄 ¡6/6!"},
-  {"id": "UgwH1nJe8CxYWvuiiRh4AaABAg", "texto": "¡Tú sí que sabes! 😄 Para mucha gente es de las más difíciles."},
-  {"id": "UgxW56FA_oIWq0nKMo94AaABAg", "texto": "¡Muy bien, casi perfecto! La capital de Austria es Viena. 🌍"}
+  {"id": "UgxPbl9ds393X3XSH7J4AaABAg", "texto": "¡Casi! La próxima seguro que caen todas. 🌍"},
+  {"id": "UgxF6Evivz-GP_En1SF4AaABAg", "texto": "¡Ánimo! Ese quiz tenía capitales difíciles, ¡a la próxima sacas más! 😄"}
  ],
  "avisar": [],
- "ignorar": [
-  {"id": "UgxTwT2KailgVCnlNnd4AaABAg", "motivo": "Comentario ambiguo, no se entiende a qué opción se refiere."}
- ]
+ "ignorar": []
 }
