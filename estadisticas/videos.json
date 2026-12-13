@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-13T22:13:55Z",
+ "leido": "2026-12-13T22:50:05Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 14,
   "suscriptores_ocultos": false,
   "vistas": 8882,
-  "videos": 14
+  "videos": 15
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -27,7 +27,7 @@
   "dyLKrNj9BkE": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1512,
+   "vistas": 1514,
    "likes": 24,
    "comentarios": 4,
    "ultimos": [
@@ -135,7 +135,7 @@
   "WUJuA5VqH-c": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1302,
+   "vistas": 1306,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -167,7 +167,7 @@
   "NnEt_WMNVrA": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1079,
+   "vistas": 1091,
    "likes": 10,
    "comentarios": 2,
    "ultimos": [
@@ -193,7 +193,7 @@
   "b3cTmUYvm64": {
    "titulo": "¿Sabes la capital de San Cristóbal y Nieves? 🌍 Solo el 10% acierta las 6 #shorts",
    "visible": "public",
-   "vistas": 1159,
+   "vistas": 1165,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -209,14 +209,14 @@
   "8_IApyCswDU": {
    "titulo": "Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "onzSuqc-TI0": {
    "titulo": "¿De qué país es esta bandera? 🌍 Solo el 10% acierta las 6 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
