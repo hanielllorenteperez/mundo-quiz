@@ -45,3 +45,6 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Sabes la capital de Samoa? 🌍 6 capitales #shorts → https://youtube.com/shorts/2E-d9YwZHK0 (público el 2026-12-15T00:30:00.000Z UTC)
 - ¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts → https://youtube.com/shorts/Vf_BirQS2nc (público el 2026-12-15T02:30:00.000Z UTC)
 - Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts → https://youtube.com/shorts/cIzojDi77gE (público el 2026-12-15T13:30:00.000Z UTC)
+
+### 2026-12-14 01:14 UTC · pedidos 2 · montados 2 · subida: no · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49188043299)
+- (nada subido)
