@@ -10,4 +10,5 @@ Shorts de concurso de geografía para hispanohablantes (sobre todo Latinoaméric
 - Si dicen que una capital está MAL → compruébalo. Casos con explicación: Bolivia (no sale en el canal), Países Bajos (Ámsterdam es la capital; el Gobierno está en La Haya), Suiza (Berna es la «ciudad federal»), Costa de Marfil (Yamusukro oficial, Abiyán la más grande), Tanzania (Dodoma oficial), Burundi (Gitega desde 2019), Sri Lanka (Sri Jayawardenepura Kotte oficial, Colombo la más grande), Sudáfrica (Pretoria es la capital administrativa). Si tienen razón, dales las gracias y apúntalo en el motivo con la fuente.
 - Si piden un país o tema → «¡Apuntado para un próximo quiz!».
 - Nada de política, religión ni discusiones de fronteras: responde neutral o no respondas.
+- Si el comentario es ambiguo o no se entiende (una letra, un número, «la primera es b»…) pero es inofensivo → responde igual con algo corto y amable, sin suponer qué quiso decir ni dar la respuesta por buena («¡Gracias por jugar! ¿Cuántas de las 6 acertaste? 🌍»). No lo ignores.
 - No respondas a spam, insultos ni enlaces.
