@@ -375,7 +375,7 @@ const RondaV: React.FC<{ d: MundoDatos; i: number; t: ReturnType<typeof tiempos>
         <Texto size={rev ? cabe(r.opciones[r.correcta], 100, 900) : 84} borde={8} color={rev ? "#ffd23f" : "#fff"} style={{ position: "absolute", top: 1340, width: 1080 }}>{rev ? r.opciones[r.correcta] : "¿Lo sabes?"}</Texto>
       ) : r.opciones.map((o, k) => <Opcion key={k} txt={o} letra={"ABC"[k]} i={k} f={f} t={t} buena={k === r.correcta} />)}
       {r.dato && d.rondas[i].d && f >= t.dato ? (
-        <div style={{ position: "absolute", left: 60, top: 1225, width: 960, height: 400, background: "#fff", border: `8px solid ${TINTA}`, borderRadius: 40, boxShadow: `0 12px 0 ${TINTA}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 22, padding: "0 44px", boxSizing: "border-box", transform: `scale(${spring({ frame: f - t.dato, fps: FPS, config: { damping: 12 } })})` }}>
+        <div style={{ position: "absolute", left: 30, top: 1225, width: 1020, height: 400, background: "#fff", border: `8px solid ${TINTA}`, borderRadius: 40, boxShadow: `0 12px 0 ${TINTA}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 22, padding: "0 44px", boxSizing: "border-box", transform: `scale(${spring({ frame: f - t.dato, fps: FPS, config: { damping: 12 } })})` }}>
           <Texto size={cabe(r.opciones[r.correcta], 66, 820)} color="#16a34a">{r.opciones[r.correcta]}</Texto>
           <Texto size={52} color={TINTA} style={{ lineHeight: 1.2 }}>{r.dato}</Texto>
         </div>
