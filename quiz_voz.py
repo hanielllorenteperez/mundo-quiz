@@ -83,7 +83,10 @@ async def main():
     for n, ro in enumerate(r["rondas"], 1):
         q = await decir(ro["pregunta"], OUT / f"q{n}.mp3")
         a = await decir(ro["respuesta"], OUT / f"a{n}.mp3", volumen="+20%")
-        datos["rondas"].append({"q": q, "a": a})
+        dato = {"q": q, "a": a}
+        if ro.get("dato"):   # dato curioso tras la respuesta (13/12: más contenido propio)
+            dato["d"] = await decir(ro["dato"], OUT / f"d{n}.mp3")
+        datos["rondas"].append(dato)
         print(n, ro["pais"], q, a)
     tono(OUT / "tic.wav", [(1300, 0.08)], 0.35)
     tono(OUT / "ding.wav", [(880, 0.10), (1320, 0.12), (1760, 0.30)], 0.4)

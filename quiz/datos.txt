@@ -1,0 +1,191 @@
+# Dato curioso por país (se oye y se lee tras la respuesta): código | dato
+es|España es uno de los países con más olivos del mundo.
+fr|Francia es uno de los países más visitados del mundo.
+it|Italia tiene el volcán Etna, muy activo.
+de|Alemania tiene frontera con nueve países.
+gb|El Reino Unido reúne cuatro naciones.
+pt|Portugal es el mayor productor de corcho.
+gr|Grecia tiene miles de islas.
+ru|Rusia es el país más grande del mundo.
+nl|Parte de Países Bajos está bajo el nivel del mar.
+be|Bélgica es famosa por su chocolate.
+at|En Austria nació Mozart.
+ie|El arpa es un símbolo de Irlanda.
+pl|En Polonia nació Marie Curie.
+se|En Suecia se entregan casi todos los premios Nobel.
+no|Noruega es famosa por sus fiordos.
+dk|El juguete Lego nació en Dinamarca.
+fi|A Finlandia la llaman el país de los mil lagos.
+cz|En Chequia está el famoso puente de Carlos.
+hu|El cubo de Rubik se inventó en Hungría.
+ua|En la bandera de Ucrania hay cielo azul y trigo amarillo.
+lu|Luxemburgo es un gran ducado.
+mc|Mónaco es el segundo país más pequeño del mundo.
+va|El Vaticano es el país más pequeño del mundo.
+ch|Suiza tiene cuatro idiomas nacionales.
+is|Islandia tiene volcanes y glaciares.
+sk|En Eslovaquia hay más de cien castillos.
+ro|El castillo de Bran, en Rumanía, se asocia a Drácula.
+bg|En Bulgaria, mover la cabeza arriba y abajo puede significar no.
+rs|Serbia no tiene salida al mar.
+hr|La corbata tiene su origen en Croacia.
+by|Gran parte de Bielorrusia está cubierta de bosques.
+ad|Andorra está en los Pirineos, entre España y Francia.
+sm|San Marino está rodeado por Italia.
+si|Eslovenia tiene más de la mitad de su tierra con bosques.
+ba|El puente de Mostar está en Bosnia y Herzegovina.
+al|La bandera de Albania tiene un águila de dos cabezas.
+lt|Lituania fue la primera república soviética en declararse independiente.
+lv|Riga, en Letonia, es famosa por su arquitectura modernista.
+ee|En Estonia se puede votar por internet.
+mt|Malta tiene templos más antiguos que las pirámides.
+cy|La bandera de Chipre lleva el mapa de la isla.
+me|El nombre Montenegro significa montaña negra.
+mk|En Macedonia del Norte está el lago Ohrid, muy antiguo.
+md|Moldavia tiene una de las bodegas más grandes del mundo.
+li|Liechtenstein no tiene aeropuerto.
+us|La bandera de Estados Unidos tiene cincuenta estrellas.
+mx|México es uno de los orígenes del chocolate.
+gt|En Guatemala están las ruinas mayas de Tikal.
+sv|El Salvador es el país más pequeño de Centroamérica continental.
+pa|El canal de Panamá une dos océanos.
+cu|Cuba es la isla más grande del Caribe.
+do|La bandera dominicana lleva una Biblia en su escudo.
+hn|Honduras tiene las ruinas mayas de Copán.
+ni|Nicaragua tiene el lago más grande de Centroamérica.
+cr|Costa Rica no tiene ejército.
+ca|Canadá tiene la costa más larga del mundo.
+ht|Haití comparte isla con República Dominicana.
+jm|Jamaica es la cuna del reggae.
+bz|El inglés es el idioma oficial de Belice.
+bs|Bahamas tiene cientos de islas.
+tt|El tambor metálico nació en Trinidad y Tobago.
+bb|En Barbados nació la cantante Rihanna.
+lc|En Santa Lucía destacan dos montañas llamadas Pitons.
+gd|A Granada la llaman la isla de las especias.
+vc|San Vicente tiene un volcán activo, La Soufrière.
+ag|Dicen que Antigua tiene una playa para cada día del año.
+dm|La bandera de Dominica tiene un loro.
+kn|San Cristóbal y Nieves es el país más pequeño de América.
+ar|En Argentina está el Aconcagua, el pico más alto de América.
+cl|Chile tiene el desierto de Atacama, muy seco.
+co|Colombia tiene costa en dos océanos.
+pe|En Perú está Machu Picchu.
+ve|En Venezuela está el salto Ángel, la cascada más alta.
+ec|Ecuador tiene las islas Galápagos.
+uy|Uruguay ganó el primer mundial de fútbol.
+py|Paraguay tiene dos idiomas oficiales: español y guaraní.
+br|Brasil es el país más grande de Sudamérica.
+gy|Guyana es el único país sudamericano con inglés oficial.
+sr|En Surinam el idioma oficial es el neerlandés.
+cn|La Gran Muralla China mide miles de kilómetros.
+jp|Japón está formado por miles de islas.
+kr|El alfabeto coreano se creó en el siglo quince.
+in|El ajedrez nació en la India.
+ir|A Irán antes se le conocía como Persia.
+iq|Irak está en la antigua Mesopotamia.
+th|Tailandia significa algo así como tierra de los libres.
+sg|Singapur es una ciudad y un país a la vez.
+ph|Filipinas tiene más de siete mil islas.
+kp|Corea del Norte tiene su propio calendario, llamado Juche.
+np|La bandera de Nepal no es rectangular.
+af|Afganistán no tiene salida al mar.
+sy|Damasco, en Siria, es una de las ciudades más antiguas.
+lb|La bandera del Líbano lleva un cedro.
+jo|En Jordania está la ciudad de Petra.
+sa|Arabia Saudí casi no tiene ríos permanentes.
+ae|En Emiratos está el Burj Khalifa, el edificio más alto.
+qa|Catar organizó el mundial de fútbol de 2022.
+kw|La moneda de Kuwait es de las más valiosas del mundo.
+vn|Vietnam es uno de los mayores productores de café.
+my|Las torres Petronas están en Malasia.
+id|Indonesia tiene más de diecisiete mil islas.
+tr|Turquía está entre Europa y Asia.
+pk|En Pakistán está el K2, la segunda montaña más alta.
+bd|Bangladés tiene uno de los deltas más grandes del mundo.
+mv|Maldivas es el país más bajo del mundo.
+om|Omán es un sultanato.
+ye|Yemen tiene la isla de Socotra, con árboles únicos.
+kh|El templo de Angkor Wat sale en la bandera de Camboya.
+mn|Mongolia es el país soberano con menor densidad de población.
+ge|En Georgia se hace vino desde hace miles de años.
+am|Armenia fue el primer estado en adoptar el cristianismo.
+az|A Azerbaiyán lo llaman la tierra del fuego.
+bt|Bután mide la felicidad de su población.
+lk|El té de Ceilán viene de Sri Lanka.
+bh|Baréin es un país formado por islas.
+la|Laos es el único país del sudeste asiático sin mar.
+mm|Myanmar antes se llamaba Birmania.
+kz|Kazajistán es el país sin mar más grande del mundo.
+uz|En Uzbekistán está Samarcanda, en la ruta de la seda.
+tm|La mayor parte de Turkmenistán es desierto.
+kg|Kirguistán es un país muy montañoso.
+tj|Tayikistán está cubierto casi todo por montañas.
+bn|Brunéi está en la isla de Borneo.
+tl|Timor Oriental se independizó en 2002.
+eg|En Egipto está la Gran Pirámide de Guiza.
+ma|En Marruecos está la ciudad azul de Chauen.
+ke|En Kenia viven famosos corredores de fondo.
+dz|Argelia es el país más grande de África.
+tn|En Túnez estuvo la antigua ciudad de Cartago.
+ly|La mayor parte de Libia es desierto del Sahara.
+et|El café tiene su origen en Etiopía.
+gh|Ghana es un gran productor de cacao.
+sn|En Senegal está el punto más occidental del África continental.
+cd|El río Congo es uno de los más profundos del mundo.
+ao|En Angola se habla portugués.
+za|Sudáfrica tiene tres capitales.
+gq|Guinea Ecuatorial tiene el español como idioma oficial.
+sd|Sudán tiene más pirámides que Egipto.
+dj|Yibuti tiene uno de los lagos más salados.
+so|Somalia tiene una de las costas más largas de África.
+ug|En Uganda viven gorilas de montaña.
+rw|A Ruanda la llaman el país de las mil colinas.
+ng|Nigeria es el país más poblado de África.
+ml|En Malí está la histórica ciudad de Tombuctú.
+ne|Níger toma su nombre del río Níger.
+cm|El nombre Camerún viene de la palabra camarones.
+ga|Gran parte de Gabón es selva.
+cg|Su capital está frente a Kinsasa, al otro lado del río.
+zm|Zambia comparte las cataratas Victoria.
+zw|Zimbabue también comparte las cataratas Victoria.
+mz|La bandera de Mozambique incluye un fusil.
+mg|En Madagascar viven los lémures.
+na|El desierto del Namib está en Namibia.
+lr|Liberia fue fundada por esclavos liberados.
+st|Santo Tomé y Príncipe es un país de islas.
+ss|Sudán del Sur es uno de los países más jóvenes.
+er|Eritrea se separó de Etiopía en 1993.
+bi|Burundi está junto al lago Tanganica.
+tz|En Tanzania está el Kilimanjaro.
+ci|Costa de Marfil es el mayor productor de cacao.
+bf|Burkina Faso significa país de la gente íntegra.
+td|El lago Chad ha perdido gran parte de su tamaño.
+mw|El lago Malaui tiene cientos de especies de peces.
+bw|En Botsuana está el delta del Okavango.
+ls|Lesoto está rodeado por Sudáfrica.
+mr|En Mauritania está la llamada estructura de Richat.
+gm|Gambia es el país más pequeño del África continental.
+gn|En Guinea nace el río Níger.
+gw|Guinea-Bisáu tiene el archipiélago de Bijagós.
+sl|Sierra Leona es famosa por sus diamantes.
+tg|Togo es un país largo y estrecho.
+bj|A Benín se le asocia con el origen del vudú.
+cf|Está en el centro del continente africano.
+cv|Cabo Verde es un archipiélago en el Atlántico.
+mu|En Mauricio vivió el ave dodo.
+sc|En Seychelles hay tortugas gigantes.
+km|Comoras exporta vainilla y ylang-ylang.
+au|En Australia hay más canguros que personas.
+nz|En Nueva Zelanda hay muchas más ovejas que personas.
+pg|En Papúa Nueva Guinea se hablan cientos de idiomas.
+fj|Fiyi tiene cientos de islas.
+ws|Samoa es famosa por sus tatuajes tradicionales.
+to|Tonga es la única monarquía de Polinesia.
+vu|El salto en liana nació en Vanuatu.
+sb|Islas Salomón tiene cientos de islas.
+ki|Kiribati tiene islas en los cuatro hemisferios.
+mh|En las Islas Marshall está el atolón Bikini.
+fm|Micronesia significa islas pequeñas.
+pw|Palaos tiene un lago lleno de medusas.
+tv|El dominio punto tv pertenece a Tuvalu.

@@ -24,7 +24,16 @@ ESTADO = AQUI / "estado-bot.json"
 HOY = AQUI / "hoy"
 BANDERAS = RAIZ / "public" / "banderas"
 FLAGS = "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/flags/4x3/"
-MUSICA = ("monkeys-spinning-monkeys.mp3", "Monkeys Spinning Monkeys")
+# varias pistas por turno (13/12): la misma música en todos los vídeos cuenta como contenido repetitivo
+# (archivo, nombre para el crédito, volumen para que suenen igual)
+MUSICAS = [
+    ("monkeys-spinning-monkeys.mp3", "Monkeys Spinning Monkeys", 1.0),
+    ("gracia--mischief-maker.mp3", "Mischief Maker", 0.5),
+    ("sneaky-snitch.mp3", "Sneaky Snitch", 0.88),
+    ("investigations.mp3", "Investigations", 1.14),
+]
+DATOS = dict(l.strip().split("|", 1) for l in (AQUI / "datos.txt").read_text(encoding="utf-8").splitlines()
+             if "|" in l and not l.startswith("#"))
 VOZ = "es-ES-AlvaroNeural"   # elegida por Haniel (11/12/2026)
 RITMO = "+6%"
 DIFICULTADES = [1, 2, 3, 4, 5, 5]
@@ -239,7 +248,7 @@ def textos(modo, rondas, rnd, previos=None, formato="opciones", cont=None):
         rnd.choice(["¿Cuántas acertaste? 👇 Escríbelo en los comentarios.", "¿Cuál fue la más difícil? 👇 Cuéntamelo abajo.", "Deja tu puntuación del 0 al 6 👇"]) + "\n\n"
         f"Respuestas:\n{lista}\n\n"
         f"{hashtags}\n\n"
-        f"Música: «{MUSICA[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\n"
+        f"Música: «{MUSICAS[0][1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\n"
         "Banderas: flag-icons (MIT). Mapa: Natural Earth (dominio público)."
     )
     etiquetas = tags_extra + ["geografía", "quiz", "trivia", "países del mundo", "mundo quiz", "cultura general",
@@ -272,15 +281,17 @@ def preparar(cuantos, modo_fijo=None):
                 print(f"  ⚠ sin bandera para {p['iso']}")
                 continue
             ops, buena = opciones(p, paises, modo, rnd)
-            rondas.append({**p, "bandera": bandera, "nivel": NIVELES[i], "opciones": ops, "correcta": buena})
+            rondas.append({**p, "dato": DATOS.get(p["iso"], ""), "bandera": bandera, "nivel": NIVELES[i], "opciones": ops, "correcta": buena})
         if len(rondas) < 6:
             print("  ⚠ faltan banderas; se salta este Short")
             continue
         intro, outro, titulo, desc, etiq = textos(modo, rondas, rnd, previos, formato, cont)
+        pista = MUSICAS[n % len(MUSICAS)]
+        desc = desc.replace(f"«{MUSICAS[0][1]}»", f"«{pista[1]}»")
         nombre = f"m{ahora:%Y%m%d-%H%M}-{k}"
         receta = {
             "modo": modo, "formato": formato, "estilo": n % 3, "voz": VOZ,
-            "gancho": "¡SIN opciones!" if formato == "abierto" else (f"Especial {CONTINENTES[cont]}" if cont else rnd.choice(["¿Llegas a la 6?", "¿Cuántas sacas?", "3 segundos cada una", "¿Puedes con la última?"])), "ritmo": RITMO, "intro": intro, "outro": outro, "musica": MUSICA[0],
+            "gancho": "¡SIN opciones!" if formato == "abierto" else (f"Especial {CONTINENTES[cont]}" if cont else rnd.choice(["¿Llegas a la 6?", "¿Cuántas sacas?", "3 segundos cada una", "¿Puedes con la última?"])), "ritmo": RITMO, "intro": intro, "outro": outro, "musica": pista[0], "vol": pista[2],
             "rondas": rondas,
             "claves": [f"{modo}:{r['iso']}" for r in rondas],
             "youtube": {"titulo": titulo, "descripcion": desc, "etiquetas": etiq},
