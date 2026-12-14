@@ -1,8 +1,6 @@
-Resumen del bot de comentarios (2026-12-13)
+Resumen del bot de comentarios (2026-12-14)
 
-## 💬 Respondidos (2)
+## 💬 Respondidos (1)
 
-- **@JesusGarcia-e5y7q** en «Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts»: _Me faltó una_ — [ver](https://www.youtube.com/watch?v=NnEt_WMNVrA&lc=UgxPbl9ds393X3XSH7J4AaABAg)
-  - ➜ ¡Casi! La próxima seguro que caen todas. 🌍
-- **@katerineperez6510** en «Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts»: _0_ — [ver](https://www.youtube.com/watch?v=dyLKrNj9BkE&lc=UgxF6Evivz-GP_En1SF4AaABAg)
-  - ➜ ¡Ánimo! Ese quiz tenía capitales difíciles, ¡a la próxima sacas más! 😄
+- **@AndyGomez-w9h** en «¿Capital de Maldivas? 🤔 6 capitales en 3 segundos #shorts»: _Todos_ — [ver](https://www.youtube.com/watch?v=gs7CRKXLKEo&lc=UgzIDOSFET7JUhK4lMx4AaABAg)
+  - ➜ ¡6/6, eres un genio de la geografía! 🌍
