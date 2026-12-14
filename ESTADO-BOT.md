@@ -37,3 +37,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-13 14:32 UTC · pedidos 4 · montados 0 · subida: no · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49122010176)
 - (nada subido)
+
+### 2026-12-14 00:33 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49182862692)
+- Reto Norteamérica y el Caribe: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts → https://youtube.com/shorts/qisCXcKZyMQ (público el 2026-12-14T16:30:00.000Z UTC)
+- De Italia a Brunéi: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/SypWYDz3bCI (público el 2026-12-14T19:30:00.000Z UTC)
+- 6 banderas, 6 países, 3 segundos ⏱️ #shorts → https://youtube.com/shorts/8S3OKXbzBm4 (público el 2026-12-14T22:30:00.000Z UTC)
+- ¿Sabes la capital de Samoa? 🌍 6 capitales #shorts → https://youtube.com/shorts/2E-d9YwZHK0 (público el 2026-12-15T00:30:00.000Z UTC)
+- ¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts → https://youtube.com/shorts/Vf_BirQS2nc (público el 2026-12-15T02:30:00.000Z UTC)
+- Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts → https://youtube.com/shorts/cIzojDi77gE (público el 2026-12-15T13:30:00.000Z UTC)
