@@ -48,3 +48,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-14 01:14 UTC · pedidos 2 · montados 2 · subida: no · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49188043299)
 - (nada subido)
+
+### 2026-12-15 06:24 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49472586868)
+- Examen de banderas 📝 ¿Apruebas? #shorts → https://youtube.com/shorts/bJ3BLqmNTVY (público el 2026-12-15T16:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Antigua y Barbuda? 🏁 #shorts → https://youtube.com/shorts/dxzub21m3PM (público el 2026-12-15T19:30:00.000Z UTC)
+- ¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts → https://youtube.com/shorts/PZPLBLfEaFw (público el 2026-12-15T22:30:00.000Z UTC)
+- ¿Sabes la capital de Mauritania? 🌍 6 capitales #shorts → https://youtube.com/shorts/Vn0HjCdHra0 (público el 2026-12-16T00:30:00.000Z UTC)
+- ¿Te sabes las banderas de Norteamérica y el Caribe? 🚩 #shorts → https://youtube.com/shorts/6WNfKXeF0Sk (público el 2026-12-16T02:30:00.000Z UTC)
+- Examen de geografía: capitales del mundo 📝 #shorts → https://youtube.com/shorts/uSM-VfG5NA0 (público el 2026-12-16T13:30:00.000Z UTC)
