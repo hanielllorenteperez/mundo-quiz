@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-15T12:12:10Z",
+ "leido": "2026-12-15T12:40:03Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 21,
@@ -193,9 +193,9 @@
   "b3cTmUYvm64": {
    "titulo": "¿Sabes la capital de San Cristóbal y Nieves? 🌍 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1280,
+   "vistas": 1281,
    "likes": 7,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@Franchesco2025",
@@ -203,8 +203,8 @@
      "likes": 0,
      "fecha": "2026-12-15T06:38:51Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Gracias por jugar! La capital de Madagascar es Antananarivo, ¡a la próxima la clavas! 🌍"
     }
    ]
   },
