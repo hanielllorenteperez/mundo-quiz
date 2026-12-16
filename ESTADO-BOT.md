@@ -56,3 +56,9 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Sabes la capital de Mauritania? 🌍 6 capitales #shorts → https://youtube.com/shorts/Vn0HjCdHra0 (público el 2026-12-16T00:30:00.000Z UTC)
 - ¿Te sabes las banderas de Norteamérica y el Caribe? 🚩 #shorts → https://youtube.com/shorts/6WNfKXeF0Sk (público el 2026-12-16T02:30:00.000Z UTC)
 - Examen de geografía: capitales del mundo 📝 #shorts → https://youtube.com/shorts/uSM-VfG5NA0 (público el 2026-12-16T13:30:00.000Z UTC)
+
+### 2026-12-16 04:51 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49713975903)
+- ¿Ojo de experto? Adivina las banderas 👀 (sin opciones) #shorts → https://youtube.com/shorts/h8JI9B9vyQA (público el 2026-12-16T16:30:00.000Z UTC)
+- Casi nadie sabe la capital de Cabo Verde 🤯 #shorts → https://youtube.com/shorts/GD7fwGWU_ns (público el 2026-12-16T19:30:00.000Z UTC)
+- ¿Ojo de experto? Adivina las banderas 👀 #shorts → https://youtube.com/shorts/VvRgb0c8LxU (público el 2026-12-16T22:30:00.000Z UTC)
+- Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/-BxysdetwlE (público el 2026-12-17T00:30:00.000Z UTC)
