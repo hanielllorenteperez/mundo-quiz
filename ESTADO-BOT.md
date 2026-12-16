@@ -62,3 +62,6 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Casi nadie sabe la capital de Cabo Verde 🤯 #shorts → https://youtube.com/shorts/GD7fwGWU_ns (público el 2026-12-16T19:30:00.000Z UTC)
 - ¿Ojo de experto? Adivina las banderas 👀 #shorts → https://youtube.com/shorts/VvRgb0c8LxU (público el 2026-12-16T22:30:00.000Z UTC)
 - Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/-BxysdetwlE (público el 2026-12-17T00:30:00.000Z UTC)
+
+### 2026-12-16 05:14 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49722764495)
+- (nada subido)
