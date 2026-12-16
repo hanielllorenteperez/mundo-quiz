@@ -3,6 +3,8 @@
  "usadas": [
   "bandera:ag",
   "bandera:am",
+  "bandera:ao",
+  "bandera:az",
   "bandera:ba",
   "bandera:bb",
   "bandera:be",
@@ -33,6 +35,7 @@
   "bandera:do",
   "bandera:dz",
   "bandera:ec",
+  "bandera:er",
   "bandera:et",
   "bandera:fi",
   "bandera:fm",
@@ -75,7 +78,9 @@
   "bandera:no",
   "bandera:nz",
   "bandera:pa",
+  "bandera:ph",
   "bandera:pk",
+  "bandera:pt",
   "bandera:pw",
   "bandera:py",
   "bandera:qa",
@@ -85,6 +90,7 @@
   "bandera:sg",
   "bandera:si",
   "bandera:sn",
+  "bandera:sr",
   "bandera:sv",
   "bandera:td",
   "bandera:tg",
@@ -118,6 +124,7 @@
   "capital:br",
   "capital:bs",
   "capital:bt",
+  "capital:ca",
   "capital:cd",
   "capital:cf",
   "capital:ch",
@@ -129,6 +136,8 @@
   "capital:cu",
   "capital:cv",
   "capital:de",
+  "capital:dk",
+  "capital:do",
   "capital:ec",
   "capital:ee",
   "capital:eg",
@@ -136,6 +145,8 @@
   "capital:es",
   "capital:fj",
   "capital:ga",
+  "capital:ge",
+  "capital:gn",
   "capital:gr",
   "capital:gt",
   "capital:gy",
@@ -199,6 +210,7 @@
   "capital:tm",
   "capital:tn",
   "capital:tt",
+  "capital:tv",
   "capital:us",
   "capital:uz",
   "capital:ve",
@@ -802,6 +814,40 @@
    "url": "https://youtube.com/shorts/-BxysdetwlE",
    "modo": "programado",
    "publica": "2026-12-17T00:30:00.000Z"
+  },
+  {
+   "nombre": "m20261216-0721-1",
+   "fecha": "2026-12-16T07:38:48.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Portugal",
+    "Filipinas",
+    "Angola",
+    "Azerbaiyán",
+    "Surinam",
+    "Eritrea"
+   ],
+   "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
+   "url": "https://youtube.com/shorts/2ZLDzTe24ok",
+   "modo": "programado",
+   "publica": "2026-12-17T02:30:00.000Z"
+  },
+  {
+   "nombre": "m20261216-0721-2",
+   "fecha": "2026-12-16T07:38:51.000Z",
+   "tema": "capital",
+   "palabras": [
+    "República Dominicana",
+    "Dinamarca",
+    "Canadá",
+    "Georgia",
+    "Tuvalu",
+    "Guinea"
+   ],
+   "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
+   "url": "https://youtube.com/shorts/-Z6oHL10xmo",
+   "modo": "programado",
+   "publica": "2026-12-17T13:30:00.000Z"
   }
  ]
 }

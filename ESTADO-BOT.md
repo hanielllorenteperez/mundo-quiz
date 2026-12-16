@@ -65,3 +65,7 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-16 05:14 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49722764495)
 - (nada subido)
+
+### 2026-12-16 07:38 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49742895807)
+- Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts → https://youtube.com/shorts/2ZLDzTe24ok (público el 2026-12-17T02:30:00.000Z UTC)
+- De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/-Z6oHL10xmo (público el 2026-12-17T13:30:00.000Z UTC)
