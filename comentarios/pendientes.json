@@ -1,6 +1,60 @@
 {
- "leido": "2026-12-16 20:26 UTC",
+ "leido": "2026-12-17 17:18 UTC",
  "max_respuestas_hoy": 7,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "-BxysdetwlE": {
+   "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. Japón → Tokio\n2. Corea del Sur → Seúl\n3. Arabia Saudí → Riad\n4. Bangladés → Daca\n5. Sri Lanka → Sri Jayawardenepura Kotte\n6. Uzbekistán → Taskent\n\n#capitales #geografia #quiz #shorts\n\nMúsica: «Sneaky Snitch» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nBanderas: flag-icons (MIT). Mapa: Natural Earth (dominio público)."
+  },
+  "-Z6oHL10xmo": {
+   "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
+   "descripcion": "Deja tu puntuación del 0 al 6 👇\n\nRespuestas:\n1. República Dominicana → Santo Domingo\n2. Dinamarca → Copenhague\n3. Canadá → Ottawa\n4. Georgia → Tiflis\n5. Tuvalu → Funafuti\n6. Guinea → Conakri\n\n#capitales #geografia #quiz #shorts\n\nMúsica: «Monkeys Spinning Monkeys» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nBanderas: flag-icons (MIT). Mapa: Natural Earth (dominio público)."
+  },
+  "2ZLDzTe24ok": {
+   "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. Portugal → Lisboa\n2. Filipinas → Manila\n3. Angola → Luanda\n4. Azerbaiyán → Bakú\n5. Surinam → Paramaribo\n6. Eritrea → Asmara\n\n#banderas #geografia #quiz #shorts\n\nMúsica: «Investigations» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nBanderas: flag-icons (MIT). Mapa: Natural Earth (dominio público)."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "UgyQ9fzxLcO-t1BKHX14AaABAg",
+   "video": "-Z6oHL10xmo",
+   "autor": "@Enhy_rgt",
+   "texto": "En la capitale de Tuvalu me había equivocado",
+   "me_gusta": 0,
+   "fecha": "2026-12-17T16:43:57Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts"
+  },
+  {
+   "id": "UgzC1C2ED7lab2t8xAl4AaABAg",
+   "video": "2ZLDzTe24ok",
+   "autor": "@abdieljimenez5871",
+   "texto": "Portal",
+   "me_gusta": 0,
+   "fecha": "2026-12-17T03:41:55Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts"
+  },
+  {
+   "id": "Ugxbsu4X5rS7R3ySer94AaABAg",
+   "video": "-BxysdetwlE",
+   "autor": "@eleazarvelascogaytán626",
+   "texto": "Bro soy un genio,adivine todas🗿🔥",
+   "me_gusta": 0,
+   "fecha": "2026-12-17T02:44:01Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts"
+  },
+  {
+   "id": "UgwtOh-gc3QIC7Mjqpp4AaABAg",
+   "video": "-BxysdetwlE",
+   "autor": "@KurtRa",
+   "texto": "Ninguno",
+   "me_gusta": 0,
+   "fecha": "2026-12-17T01:42:50Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts"
+  }
+ ]
 }
