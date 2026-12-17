@@ -69,3 +69,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 ### 2026-12-16 07:38 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49742895807)
 - Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts → https://youtube.com/shorts/2ZLDzTe24ok (público el 2026-12-17T02:30:00.000Z UTC)
 - De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/-Z6oHL10xmo (público el 2026-12-17T13:30:00.000Z UTC)
+
+### 2026-12-17 01:47 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/49947098480)
+- La última bandera casi nadie la sabe 🤯 #shorts → https://youtube.com/shorts/G5b6PKGoV-c (público el 2026-12-17T16:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Tanzania? 🏁 #shorts → https://youtube.com/shorts/TrBheG7ihjI (público el 2026-12-17T19:30:00.000Z UTC)
+- Banderas de Sudamérica 🌍 ¿Cuántas reconoces? (sin opciones) #shorts → https://youtube.com/shorts/iPJbUZBloKI (público el 2026-12-17T22:30:00.000Z UTC)
+- ¿Y la capital de Bielorrusia? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/bixACtvQowc (público el 2026-12-18T00:30:00.000Z UTC)
+- Si aciertas las 6 banderas, sabes mucho 🧠 #shorts → https://youtube.com/shorts/JXaYQmZfRKI (público el 2026-12-18T02:30:00.000Z UTC)
+- De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/GFcV8V7ptds (público el 2026-12-18T13:30:00.000Z UTC)
