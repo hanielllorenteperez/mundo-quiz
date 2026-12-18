@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-18T17:52:55Z",
+ "leido": "2026-12-18T20:30:16Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 37,
   "suscriptores_ocultos": false,
   "vistas": 24284,
-  "videos": 42
+  "videos": 43
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -270,7 +270,7 @@
   "FMU2qQbl7Gw": {
    "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1193,
+   "vistas": 1195,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -310,7 +310,7 @@
   "Vf_BirQS2nc": {
    "titulo": "¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1202,
+   "vistas": 1217,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -318,7 +318,7 @@
   "cIzojDi77gE": {
    "titulo": "Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 1123,
+   "vistas": 1126,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -358,7 +358,7 @@
   "6WNfKXeF0Sk": {
    "titulo": "¿Te sabes las banderas de Norteamérica y el Caribe? 🚩 #shorts",
    "visible": "public",
-   "vistas": 893,
+   "vistas": 900,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "uSM-VfG5NA0": {
    "titulo": "Examen de geografía: capitales del mundo 📝 #shorts",
    "visible": "public",
-   "vistas": 738,
+   "vistas": 750,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1023,
+   "vistas": 1024,
    "likes": 12,
    "comentarios": 2,
    "ultimos": [
@@ -425,7 +425,7 @@
   "2ZLDzTe24ok": {
    "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 955,
+   "vistas": 961,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -470,7 +470,7 @@
   "G5b6PKGoV-c": {
    "titulo": "La última bandera casi nadie la sabe 🤯 #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -478,7 +478,7 @@
   "TrBheG7ihjI": {
    "titulo": "Capitales: ¿llegas hasta Tanzania? 🏁 #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -486,15 +486,15 @@
   "iPJbUZBloKI": {
    "titulo": "Banderas de Sudamérica 🌍 ¿Cuántas reconoces? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 3,
-   "likes": 0,
+   "vistas": 8,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "bixACtvQowc": {
    "titulo": "¿Y la capital de Bielorrusia? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 848,
+   "vistas": 854,
    "likes": 12,
    "comentarios": 1,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 816,
+   "vistas": 837,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -520,7 +520,7 @@
   "GFcV8V7ptds": {
    "titulo": "De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 668,
+   "vistas": 888,
    "likes": 13,
    "comentarios": 1,
    "ultimos": [
@@ -537,8 +537,8 @@
   },
   "IKEaC8a_yu4": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
