@@ -77,3 +77,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Y la capital de Bielorrusia? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/bixACtvQowc (público el 2026-12-18T00:30:00.000Z UTC)
 - Si aciertas las 6 banderas, sabes mucho 🧠 #shorts → https://youtube.com/shorts/JXaYQmZfRKI (público el 2026-12-18T02:30:00.000Z UTC)
 - De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/GFcV8V7ptds (público el 2026-12-18T13:30:00.000Z UTC)
+
+### 2026-12-18 16:13 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50324677001)
+- Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts → https://youtube.com/shorts/IKEaC8a_yu4 (público el 2026-12-18T19:30:00.000Z UTC)
+- ¿Conoces las capitales de Sudamérica? 🗺️ #shorts → https://youtube.com/shorts/v27xf3SnMYY (público el 2026-12-18T22:30:00.000Z UTC)
+- Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts → https://youtube.com/shorts/CNIIqfaQgeA (público el 2026-12-19T00:30:00.000Z UTC)
+- 6 capitales, 3 segundos cada una ⏱️ #shorts → https://youtube.com/shorts/Pjst8SsPg20 (público el 2026-12-19T02:30:00.000Z UTC)
+- Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts → https://youtube.com/shorts/hFlPwBuHcfc (público el 2026-12-19T13:30:00.000Z UTC)
+- ¿Cuántas capitales del mundo te sabes? 🌍 #shorts → https://youtube.com/shorts/Cq3kH0HMLzE (público el 2026-12-19T16:30:00.000Z UTC)
