@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-17T22:48:22Z",
+ "leido": "2026-12-18T00:58:49Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 30,
   "suscriptores_ocultos": false,
   "vistas": 21118,
-  "videos": 39
+  "videos": 40
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -270,7 +270,7 @@
   "FMU2qQbl7Gw": {
    "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1189,
+   "vistas": 1191,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -302,15 +302,15 @@
   "2E-d9YwZHK0": {
    "titulo": "¿Sabes la capital de Samoa? 🌍 6 capitales #shorts",
    "visible": "public",
-   "vistas": 1019,
-   "likes": 13,
+   "vistas": 1022,
+   "likes": 12,
    "comentarios": 0,
    "ultimos": []
   },
   "Vf_BirQS2nc": {
    "titulo": "¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1170,
+   "vistas": 1186,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -358,7 +358,7 @@
   "6WNfKXeF0Sk": {
    "titulo": "¿Te sabes las banderas de Norteamérica y el Caribe? 🚩 #shorts",
    "visible": "public",
-   "vistas": 881,
+   "vistas": 884,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "uSM-VfG5NA0": {
    "titulo": "Examen de geografía: capitales del mundo 📝 #shorts",
    "visible": "public",
-   "vistas": 678,
+   "vistas": 705,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -398,8 +398,8 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 872,
-   "likes": 11,
+   "vistas": 894,
+   "likes": 12,
    "comentarios": 2,
    "ultimos": [
     {
@@ -425,8 +425,8 @@
   "2ZLDzTe24ok": {
    "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 807,
-   "likes": 10,
+   "vistas": 836,
+   "likes": 11,
    "comentarios": 1,
    "ultimos": [
     {
@@ -443,8 +443,8 @@
   "-Z6oHL10xmo": {
    "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 898,
-   "likes": 17,
+   "vistas": 903,
+   "likes": 18,
    "comentarios": 1,
    "ultimos": [
     {
@@ -484,9 +484,9 @@
   },
   "bixACtvQowc": {
    "titulo": "¿Y la capital de Bielorrusia? 🗺️ Reto de geografía #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 14,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
