@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-18T22:25:34Z",
+ "leido": "2026-12-19T01:15:34Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 38,
   "suscriptores_ocultos": false,
   "vistas": 24284,
-  "videos": 43
+  "videos": 45
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -193,7 +193,7 @@
   "b3cTmUYvm64": {
    "titulo": "¿Sabes la capital de San Cristóbal y Nieves? 🌍 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1290,
+   "vistas": 1293,
    "likes": 8,
    "comentarios": 3,
    "ultimos": [
@@ -358,7 +358,7 @@
   "6WNfKXeF0Sk": {
    "titulo": "¿Te sabes las banderas de Norteamérica y el Caribe? 🚩 #shorts",
    "visible": "public",
-   "vistas": 902,
+   "vistas": 904,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -382,7 +382,7 @@
   "GD7fwGWU_ns": {
    "titulo": "Casi nadie sabe la capital de Cabo Verde 🤯 #shorts",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 11,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1025,
+   "vistas": 1027,
    "likes": 12,
    "comentarios": 2,
    "ultimos": [
@@ -486,7 +486,7 @@
   "iPJbUZBloKI": {
    "titulo": "Banderas de Sudamérica 🌍 ¿Cuántas reconoces? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 8,
+   "vistas": 9,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -494,7 +494,7 @@
   "bixACtvQowc": {
    "titulo": "¿Y la capital de Bielorrusia? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 859,
+   "vistas": 864,
    "likes": 12,
    "comentarios": 1,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 857,
+   "vistas": 862,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -520,7 +520,7 @@
   "GFcV8V7ptds": {
    "titulo": "De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 888,
+   "vistas": 910,
    "likes": 13,
    "comentarios": 1,
    "ultimos": [
@@ -538,14 +538,14 @@
   "IKEaC8a_yu4": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "v27xf3SnMYY": {
    "titulo": "¿Conoces las capitales de Sudamérica? 🗺️ #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -553,9 +553,9 @@
   },
   "CNIIqfaQgeA": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 123,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
