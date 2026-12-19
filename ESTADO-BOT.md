@@ -85,3 +85,9 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - 6 capitales, 3 segundos cada una ⏱️ #shorts → https://youtube.com/shorts/Pjst8SsPg20 (público el 2026-12-19T02:30:00.000Z UTC)
 - Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts → https://youtube.com/shorts/hFlPwBuHcfc (público el 2026-12-19T13:30:00.000Z UTC)
 - ¿Cuántas capitales del mundo te sabes? 🌍 #shorts → https://youtube.com/shorts/Cq3kH0HMLzE (público el 2026-12-19T16:30:00.000Z UTC)
+
+### 2026-12-19 15:09 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50499749465)
+- ¿Te sabes las banderas de Asia? 🚩 #shorts → https://youtube.com/shorts/bl6EctT7MUc (público el 2026-12-19T19:30:00.000Z UTC)
+- ¿Y la capital de Turquía? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/MQkxaorW32Q (público el 2026-12-19T22:30:00.000Z UTC)
+- La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts → https://youtube.com/shorts/BeOCOV3_63Y (público el 2026-12-20T00:30:00.000Z UTC)
+- Si aciertas las 6 capitales, sabes mucho 🧠 #shorts → https://youtube.com/shorts/TwLzYHeQGCQ (público el 2026-12-20T02:30:00.000Z UTC)
