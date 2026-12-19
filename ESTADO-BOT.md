@@ -91,3 +91,6 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Y la capital de Turquía? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/MQkxaorW32Q (público el 2026-12-19T22:30:00.000Z UTC)
 - La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts → https://youtube.com/shorts/BeOCOV3_63Y (público el 2026-12-20T00:30:00.000Z UTC)
 - Si aciertas las 6 capitales, sabes mucho 🧠 #shorts → https://youtube.com/shorts/TwLzYHeQGCQ (público el 2026-12-20T02:30:00.000Z UTC)
+
+### 2026-12-19 16:08 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50507398928)
+- (nada subido)
