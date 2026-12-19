@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T19:17:10Z",
+ "leido": "2026-12-19T19:49:19Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 43,
   "suscriptores_ocultos": false,
   "vistas": 27458,
-  "videos": 48
+  "videos": 49
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -366,7 +366,7 @@
   "uSM-VfG5NA0": {
    "titulo": "Examen de geografía: capitales del mundo 📝 #shorts",
    "visible": "public",
-   "vistas": 763,
+   "vistas": 762,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1031,
+   "vistas": 1032,
    "likes": 12,
    "comentarios": 2,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 984,
+   "vistas": 994,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -520,7 +520,7 @@
   "GFcV8V7ptds": {
    "titulo": "De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 956,
+   "vistas": 953,
    "likes": 15,
    "comentarios": 1,
    "ultimos": [
@@ -538,7 +538,7 @@
   "IKEaC8a_yu4": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -554,7 +554,7 @@
   "CNIIqfaQgeA": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 923,
+   "vistas": 974,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -581,7 +581,7 @@
   "Pjst8SsPg20": {
    "titulo": "6 capitales, 3 segundos cada una ⏱️ #shorts",
    "visible": "public",
-   "vistas": 888,
+   "vistas": 876,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -589,8 +589,8 @@
   "hFlPwBuHcfc": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1023,
-   "likes": 13,
+   "vistas": 1078,
+   "likes": 12,
    "comentarios": 0,
    "ultimos": []
   },
@@ -604,7 +604,7 @@
   },
   "bl6EctT7MUc": {
    "titulo": "¿Te sabes las banderas de Asia? 🚩 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -628,6 +628,22 @@
   },
   "TwLzYHeQGCQ": {
    "titulo": "Si aciertas las 6 capitales, sabes mucho 🧠 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "R6TdGDsHTLc": {
+   "titulo": "¿De qué país es esta bandera? 🌍 6 retos #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "LTdQ4s4mXaQ": {
+   "titulo": "Capitales de Sudamérica 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
