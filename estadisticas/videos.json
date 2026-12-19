@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T01:15:34Z",
+ "leido": "2026-12-19T05:42:21Z",
  "canal": {
   "nombre": "Mundo Quiz",
-  "suscriptores": 38,
+  "suscriptores": 39,
   "suscriptores_ocultos": false,
-  "vistas": 24284,
-  "videos": 45
+  "vistas": 25434,
+  "videos": 46
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -358,7 +358,7 @@
   "6WNfKXeF0Sk": {
    "titulo": "¿Te sabes las banderas de Norteamérica y el Caribe? 🚩 #shorts",
    "visible": "public",
-   "vistas": 904,
+   "vistas": 906,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "uSM-VfG5NA0": {
    "titulo": "Examen de geografía: capitales del mundo 📝 #shorts",
    "visible": "public",
-   "vistas": 753,
+   "vistas": 760,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1027,
+   "vistas": 1028,
    "likes": 12,
    "comentarios": 2,
    "ultimos": [
@@ -425,7 +425,7 @@
   "2ZLDzTe24ok": {
    "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 968,
+   "vistas": 969,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -452,7 +452,7 @@
   "-Z6oHL10xmo": {
    "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 931,
+   "vistas": 935,
    "likes": 19,
    "comentarios": 1,
    "ultimos": [
@@ -486,7 +486,7 @@
   "iPJbUZBloKI": {
    "titulo": "Banderas de Sudamérica 🌍 ¿Cuántas reconoces? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 10,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -494,8 +494,8 @@
   "bixACtvQowc": {
    "titulo": "¿Y la capital de Bielorrusia? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 864,
-   "likes": 12,
+   "vistas": 868,
+   "likes": 13,
    "comentarios": 1,
    "ultimos": [
     {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 862,
+   "vistas": 866,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -520,8 +520,8 @@
   "GFcV8V7ptds": {
    "titulo": "De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 910,
-   "likes": 13,
+   "vistas": 938,
+   "likes": 14,
    "comentarios": 1,
    "ultimos": [
     {
@@ -546,7 +546,7 @@
   "v27xf3SnMYY": {
    "titulo": "¿Conoces las capitales de Sudamérica? 🗺️ #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -554,16 +554,35 @@
   "CNIIqfaQgeA": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 123,
-   "likes": 3,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 867,
+   "likes": 13,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@LeonardoSilva-q8p4j",
+     "texto": "Tuve: India,costa de marfil, y Tuvalu",
+     "likes": 1,
+     "fecha": "2026-12-19T01:58:36Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@GaelGael-p2w",
+     "texto": "Todas estuve bien",
+     "likes": 1,
+     "fecha": "2026-12-19T01:34:49Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "Pjst8SsPg20": {
    "titulo": "6 capitales, 3 segundos cada una ⏱️ #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 547,
+   "likes": 10,
    "comentarios": 0,
    "ultimos": []
   },
