@@ -94,3 +94,7 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-19 16:08 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50507398928)
 - (nada subido)
+
+### 2026-12-19 19:17 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50527250882)
+- ¿De qué país es esta bandera? 🌍 6 retos #shorts → https://youtube.com/shorts/R6TdGDsHTLc (público el 2026-12-20T13:30:00.000Z UTC)
+- Capitales de Sudamérica 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/LTdQ4s4mXaQ (público el 2026-12-20T16:30:00.000Z UTC)
