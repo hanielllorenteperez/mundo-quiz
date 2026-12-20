@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T19:49:19Z",
+ "leido": "2026-12-20T00:00:14Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 43,
   "suscriptores_ocultos": false,
   "vistas": 27458,
-  "videos": 49
+  "videos": 50
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -244,7 +244,7 @@
   "gs7CRKXLKEo": {
    "titulo": "¿Capital de Maldivas? 🤔 6 capitales en 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1302,
+   "vistas": 1303,
    "likes": 12,
    "comentarios": 2,
    "ultimos": [
@@ -358,7 +358,7 @@
   "6WNfKXeF0Sk": {
    "titulo": "¿Te sabes las banderas de Norteamérica y el Caribe? 🚩 #shorts",
    "visible": "public",
-   "vistas": 908,
+   "vistas": 912,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -366,7 +366,7 @@
   "uSM-VfG5NA0": {
    "titulo": "Examen de geografía: capitales del mundo 📝 #shorts",
    "visible": "public",
-   "vistas": 762,
+   "vistas": 765,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1032,
+   "vistas": 1035,
    "likes": 12,
    "comentarios": 2,
    "ultimos": [
@@ -425,7 +425,7 @@
   "2ZLDzTe24ok": {
    "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 968,
+   "vistas": 969,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -452,8 +452,8 @@
   "-Z6oHL10xmo": {
    "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 1017,
-   "likes": 21,
+   "vistas": 1019,
+   "likes": 22,
    "comentarios": 1,
    "ultimos": [
     {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 994,
+   "vistas": 1007,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -520,7 +520,7 @@
   "GFcV8V7ptds": {
    "titulo": "De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 953,
+   "vistas": 959,
    "likes": 15,
    "comentarios": 1,
    "ultimos": [
@@ -538,7 +538,7 @@
   "IKEaC8a_yu4": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -546,7 +546,7 @@
   "v27xf3SnMYY": {
    "titulo": "¿Conoces las capitales de Sudamérica? 🗺️ #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -554,8 +554,8 @@
   "CNIIqfaQgeA": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 974,
-   "likes": 13,
+   "vistas": 1016,
+   "likes": 15,
    "comentarios": 2,
    "ultimos": [
     {
@@ -581,23 +581,33 @@
   "Pjst8SsPg20": {
    "titulo": "6 capitales, 3 segundos cada una ⏱️ #shorts",
    "visible": "public",
-   "vistas": 876,
+   "vistas": 896,
    "likes": 12,
-   "comentarios": 0,
-   "ultimos": []
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@nosequeponer-r2y",
+     "texto": "Los logre todos",
+     "likes": 0,
+     "fecha": "2026-12-19T20:39:49Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "hFlPwBuHcfc": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1078,
-   "likes": 12,
+   "vistas": 1163,
+   "likes": 13,
    "comentarios": 0,
    "ultimos": []
   },
   "Cq3kH0HMLzE": {
    "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -605,14 +615,14 @@
   "bl6EctT7MUc": {
    "titulo": "¿Te sabes las banderas de Asia? 🚩 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "MQkxaorW32Q": {
    "titulo": "¿Y la capital de Turquía? 🗺️ Reto de geografía #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
