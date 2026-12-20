@@ -98,3 +98,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 ### 2026-12-19 19:17 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50527250882)
 - ¿De qué país es esta bandera? 🌍 6 retos #shorts → https://youtube.com/shorts/R6TdGDsHTLc (público el 2026-12-20T13:30:00.000Z UTC)
 - Capitales de Sudamérica 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/LTdQ4s4mXaQ (público el 2026-12-20T16:30:00.000Z UTC)
+
+### 2026-12-20 15:43 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50639567694)
+- ¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos (sin opciones) #shorts → https://youtube.com/shorts/3pG6I5hJHog (público el 2026-12-20T19:30:00.000Z UTC)
+- ¿Y la capital de Indonesia? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/hbb62O51Vo4 (público el 2026-12-20T22:30:00.000Z UTC)
+- Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? #shorts → https://youtube.com/shorts/XaY17BRID0I (público el 2026-12-21T00:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Costa de Marfil? 🏁 #shorts → https://youtube.com/shorts/bVvY5VIxScM (público el 2026-12-21T02:30:00.000Z UTC)
+- Reto Asia: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts → https://youtube.com/shorts/FPR0fwypcQM (público el 2026-12-21T13:30:00.000Z UTC)
+- De China a Gambia: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/-gpoukT6c40 (público el 2026-12-21T16:30:00.000Z UTC)
