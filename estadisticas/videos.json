@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-20T00:00:14Z",
+ "leido": "2026-12-20T00:54:44Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 43,
   "suscriptores_ocultos": false,
   "vistas": 27458,
-  "videos": 50
+  "videos": 51
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1007,
+   "vistas": 1002,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -520,7 +520,7 @@
   "GFcV8V7ptds": {
    "titulo": "De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 959,
+   "vistas": 958,
    "likes": 15,
    "comentarios": 1,
    "ultimos": [
@@ -554,7 +554,7 @@
   "CNIIqfaQgeA": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 1016,
+   "vistas": 994,
    "likes": 15,
    "comentarios": 2,
    "ultimos": [
@@ -599,8 +599,8 @@
   "hFlPwBuHcfc": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1163,
-   "likes": 13,
+   "vistas": 1218,
+   "likes": 14,
    "comentarios": 0,
    "ultimos": []
   },
@@ -630,8 +630,8 @@
   },
   "BeOCOV3_63Y": {
    "titulo": "La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 28,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
