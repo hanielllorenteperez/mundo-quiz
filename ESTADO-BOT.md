@@ -106,3 +106,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Capitales: ¿llegas hasta Costa de Marfil? 🏁 #shorts → https://youtube.com/shorts/bVvY5VIxScM (público el 2026-12-21T02:30:00.000Z UTC)
 - Reto Asia: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts → https://youtube.com/shorts/FPR0fwypcQM (público el 2026-12-21T13:30:00.000Z UTC)
 - De China a Gambia: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/-gpoukT6c40 (público el 2026-12-21T16:30:00.000Z UTC)
+
+### 2026-12-21 19:02 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50866235691)
+- ¿Cuántas banderas del mundo conoces? 🚩 #shorts → https://youtube.com/shorts/L1UgbFhBsMw (público el 2026-12-21T19:30:00.000Z UTC)
+- Casi nadie sabe la capital de Kirguistán 🤯 #shorts → https://youtube.com/shorts/EYtv_ooQln0 (público el 2026-12-21T22:30:00.000Z UTC)
+- Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? (sin opciones) #shorts → https://youtube.com/shorts/z_9pI-xkcTA (público el 2026-12-22T00:30:00.000Z UTC)
+- Especial Sudamérica: ¿sabes la capital de Guyana? 🤔 #shorts → https://youtube.com/shorts/beSzJ5GsDhQ (público el 2026-12-22T02:30:00.000Z UTC)
+- Examen de banderas 📝 ¿Apruebas? #shorts → https://youtube.com/shorts/KO9rOTftf5k (público el 2026-12-22T13:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Islas Marshall? 🏁 #shorts → https://youtube.com/shorts/-6Uul3FWSJw (público el 2026-12-22T16:30:00.000Z UTC)
