@@ -126,3 +126,7 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-22 18:09 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51129469666)
 - (nada subido)
+
+### 2026-12-22 20:59 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51165479698)
+- Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts → https://youtube.com/shorts/CIZhS1vLXTU (público el 2026-12-23T13:30:00.000Z UTC)
+- ¿Y la capital de Jamaica? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/5jn27jS6SSg (público el 2026-12-23T16:30:00.000Z UTC)

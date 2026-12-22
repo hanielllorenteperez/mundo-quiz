@@ -76,6 +76,7 @@
   "bandera:in",
   "bandera:iq",
   "bandera:ir",
+  "bandera:is",
   "bandera:it",
   "bandera:jm",
   "bandera:jo",
@@ -179,6 +180,7 @@
   "bandera:ws",
   "bandera:ye",
   "bandera:za",
+  "bandera:zm",
   "bandera:zw",
   "capital:ad",
   "capital:ae",
@@ -209,6 +211,7 @@
   "capital:ca",
   "capital:cd",
   "capital:cf",
+  "capital:cg",
   "capital:ch",
   "capital:ci",
   "capital:cl",
@@ -258,6 +261,7 @@
   "capital:ir",
   "capital:is",
   "capital:it",
+  "capital:jm",
   "capital:jp",
   "capital:ke",
   "capital:kg",
@@ -1564,6 +1568,40 @@
    "url": "https://youtube.com/shorts/_CSx58LgK9w",
    "modo": "programado",
    "publica": "2026-12-23T02:30:00.000Z"
+  },
+  {
+   "nombre": "m20261222-2045-1",
+   "fecha": "2026-12-22T20:58:58.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Reino Unido",
+    "Corea del Sur",
+    "Islandia",
+    "Zambia",
+    "Palaos",
+    "Dominica"
+   ],
+   "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
+   "url": "https://youtube.com/shorts/CIZhS1vLXTU",
+   "modo": "programado",
+   "publica": "2026-12-23T13:30:00.000Z"
+  },
+  {
+   "nombre": "m20261222-2045-2",
+   "fecha": "2026-12-22T20:59:02.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Uruguay",
+    "Chequia",
+    "Jamaica",
+    "República del Congo",
+    "Dominica",
+    "Cabo Verde"
+   ],
+   "titulo": "¿Y la capital de Jamaica? 🗺️ Reto de geografía #shorts",
+   "url": "https://youtube.com/shorts/5jn27jS6SSg",
+   "modo": "programado",
+   "publica": "2026-12-23T16:30:00.000Z"
   }
  ]
 }
