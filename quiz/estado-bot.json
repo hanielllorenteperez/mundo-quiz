@@ -4,6 +4,7 @@
   "bandera:ae",
   "bandera:af",
   "bandera:ag",
+  "bandera:al",
   "bandera:am",
   "bandera:ao",
   "bandera:ar",
@@ -103,6 +104,7 @@
   "bandera:mc",
   "bandera:md",
   "bandera:me",
+  "bandera:mg",
   "bandera:mh",
   "bandera:mk",
   "bandera:ml",
@@ -158,6 +160,7 @@
   "bandera:tj",
   "bandera:tl",
   "bandera:tm",
+  "bandera:tn",
   "bandera:to",
   "bandera:tr",
   "bandera:tt",
@@ -188,6 +191,7 @@
   "capital:at",
   "capital:au",
   "capital:az",
+  "capital:ba",
   "capital:bb",
   "capital:bd",
   "capital:be",
@@ -235,6 +239,7 @@
   "capital:gb",
   "capital:gd",
   "capital:ge",
+  "capital:gh",
   "capital:gm",
   "capital:gn",
   "capital:gq",
@@ -291,6 +296,7 @@
   "capital:my",
   "capital:mz",
   "capital:na",
+  "capital:ne",
   "capital:ng",
   "capital:ni",
   "capital:nl",
@@ -308,6 +314,7 @@
   "capital:pw",
   "capital:py",
   "capital:qa",
+  "capital:rs",
   "capital:ru",
   "capital:rw",
   "capital:sa",
@@ -1489,6 +1496,74 @@
    "url": "https://youtube.com/shorts/-6Uul3FWSJw",
    "modo": "programado",
    "publica": "2026-12-22T16:30:00.000Z"
+  },
+  {
+   "nombre": "m20261222-0152-1",
+   "fecha": "2026-12-22T02:29:07.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Venezuela",
+    "Corea del Sur",
+    "Túnez",
+    "Albania",
+    "San Cristóbal y Nieves",
+    "Samoa"
+   ],
+   "titulo": "6 banderas, 6 países, 3 segundos ⏱️ (sin opciones) #shorts",
+   "url": "https://youtube.com/shorts/KW-UxXucy2k",
+   "modo": "programado",
+   "publica": "2026-12-22T19:30:00.000Z"
+  },
+  {
+   "nombre": "m20261222-0152-2",
+   "fecha": "2026-12-22T02:29:10.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Ecuador",
+    "Corea del Sur",
+    "Serbia",
+    "Níger",
+    "Kazajistán",
+    "Guinea-Bisáu"
+   ],
+   "titulo": "De Ecuador a Guinea-Bisáu: ¿sabes sus capitales? 🌎 #shorts",
+   "url": "https://youtube.com/shorts/TatX46kS8BM",
+   "modo": "programado",
+   "publica": "2026-12-22T22:30:00.000Z"
+  },
+  {
+   "nombre": "m20261222-0152-3",
+   "fecha": "2026-12-22T02:29:12.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Egipto",
+    "Marruecos",
+    "Etiopía",
+    "Madagascar",
+    "Guinea-Bisáu",
+    "Comoras"
+   ],
+   "titulo": "Reto África: 6 banderas en 3 segundos ⏱️ #shorts",
+   "url": "https://youtube.com/shorts/PhspqSw-l8o",
+   "modo": "programado",
+   "publica": "2026-12-23T00:30:00.000Z"
+  },
+  {
+   "nombre": "m20261222-0152-4",
+   "fecha": "2026-12-22T02:29:16.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Rusia",
+    "Honduras",
+    "Ghana",
+    "Bosnia y Herzegovina",
+    "Myanmar",
+    "Palaos"
+   ],
+   "titulo": "Casi nadie sabe la capital de Palaos 🤯 #shorts",
+   "url": "https://youtube.com/shorts/_CSx58LgK9w",
+   "modo": "programado",
+   "publica": "2026-12-23T02:30:00.000Z"
   }
  ]
 }

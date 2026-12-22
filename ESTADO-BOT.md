@@ -114,3 +114,9 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Especial Sudamérica: ¿sabes la capital de Guyana? 🤔 #shorts → https://youtube.com/shorts/beSzJ5GsDhQ (público el 2026-12-22T02:30:00.000Z UTC)
 - Examen de banderas 📝 ¿Apruebas? #shorts → https://youtube.com/shorts/KO9rOTftf5k (público el 2026-12-22T13:30:00.000Z UTC)
 - Capitales: ¿llegas hasta Islas Marshall? 🏁 #shorts → https://youtube.com/shorts/-6Uul3FWSJw (público el 2026-12-22T16:30:00.000Z UTC)
+
+### 2026-12-22 02:29 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/50948566505)
+- 6 banderas, 6 países, 3 segundos ⏱️ (sin opciones) #shorts → https://youtube.com/shorts/KW-UxXucy2k (público el 2026-12-22T19:30:00.000Z UTC)
+- De Ecuador a Guinea-Bisáu: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/TatX46kS8BM (público el 2026-12-22T22:30:00.000Z UTC)
+- Reto África: 6 banderas en 3 segundos ⏱️ #shorts → https://youtube.com/shorts/PhspqSw-l8o (público el 2026-12-23T00:30:00.000Z UTC)
+- Casi nadie sabe la capital de Palaos 🤯 #shorts → https://youtube.com/shorts/_CSx58LgK9w (público el 2026-12-23T02:30:00.000Z UTC)
