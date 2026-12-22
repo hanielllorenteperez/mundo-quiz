@@ -120,3 +120,6 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - De Ecuador a Guinea-Bisáu: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/TatX46kS8BM (público el 2026-12-22T22:30:00.000Z UTC)
 - Reto África: 6 banderas en 3 segundos ⏱️ #shorts → https://youtube.com/shorts/PhspqSw-l8o (público el 2026-12-23T00:30:00.000Z UTC)
 - Casi nadie sabe la capital de Palaos 🤯 #shorts → https://youtube.com/shorts/_CSx58LgK9w (público el 2026-12-23T02:30:00.000Z UTC)
+
+### 2026-12-22 16:20 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51105007976)
+- (nada subido)
