@@ -20,10 +20,12 @@ Necesita los secretos YT_CLIENT_ID, YT_CLIENT_SECRET y YT_REFRESH_TOKEN, con un 
 el alcance youtube.force-ssl (el de solo subir vídeos NO deja leer ni responder comentarios).
 
 Cupo de YouTube: leer = 1-3 unidades; cada respuesta = 50. Las subidas de vídeos gastan ~9.600 de 10.000,
-por eso el límite es de 7 respuestas al día. Si YouTube dice que no hay cupo, para y lo deja para mañana.
+Las subidas tienen cupo aparte (100 al día); tope: 20 respuestas al día (decisión 23/12, no subir sin permiso). Si YouTube dice que no hay cupo, para y lo deja para mañana.
 """
 import json
 import os
+import random
+import time
 import sys
 from datetime import datetime, timezone
 
@@ -32,7 +34,7 @@ from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
 CANAL = os.environ.get("YT_CANAL", "UCZNbZBS4F5Deqb7GTD3Jqsg")  # @MundoQuizCapitales
-MAX_RESPUESTAS = int(os.environ.get("MAX_RESPUESTAS", "7"))
+MAX_RESPUESTAS = int(os.environ.get("MAX_RESPUESTAS", "20"))
 CARPETA = "comentarios"
 P_PEND = os.path.join(CARPETA, "pendientes.json")
 P_RESP = os.path.join(CARPETA, "respuestas.json")
@@ -147,6 +149,8 @@ def responder():
         if hechas_hoy >= MAX_RESPUESTAS:
             quedan.append(cid)
             continue
+        if publicadas:
+            time.sleep(random.randint(40, 170))  # pausa como de persona
         try:
             yt = yt or youtube()
             yt.comments().insert(part="snippet", body={"snippet": {"parentId": cid, "textOriginal": texto[:900]}}).execute()
@@ -164,7 +168,7 @@ def responder():
             print(f"::warning::No se pudo responder a {cid}: {e}")
             continue
         hechas_hoy += 1
-        hechos[cid] = {"accion": "respondido", "fecha": hoy, "texto": texto}
+        hechos[cid] = {"accion": "respondido", "fecha": hoy, "texto": texto, "autor": pend.get(cid, {}).get("autor", "")}
         publicadas.append((cid, texto))
 
     for clave, lista, accion in (("avisar", avisos, "avisado"), ("ignorar", ignorados, "ignorado")):
@@ -189,6 +193,12 @@ def responder():
         md += [f"## ⏳ Para mañana ({len(quedan)})", "Límite diario de respuestas o cupo de YouTube.", ""]
     if ignorados:
         md += [f"## 🗑️ Ignorados ({len(ignorados)})", ""] + [f"- {linea(c)} ({m})" for c, m in ignorados] + [""]
+    try:
+        previo = open(P_RESUMEN, encoding="utf-8").read()
+    except FileNotFoundError:
+        previo = ""
+    if previo.startswith(md[0]):  # varias pasadas el mismo día: se acumulan
+        md = [previo.rstrip(), "", f"### Pasada de las {datetime.now(timezone.utc):%H:%M} UTC", ""] + md[2:]
     open(P_RESUMEN, "w", encoding="utf-8").write("\n".join(md))
     print("\n".join(md))
     # Para el paso del Issue: hay algo que contar?

@@ -14,3 +14,8 @@ Shorts de concurso de geografía para hispanohablantes (sobre todo Latinoaméric
 - Nada de política, religión ni discusiones de fronteras: responde neutral o no respondas.
 - Si el comentario es ambiguo o no se entiende (una letra, un número, «la primera es b»…) pero es inofensivo → responde igual con algo corto y amable, sin suponer qué quiso decir ni dar la respuesta por buena («¡Gracias por jugar! ¿Cuántas de las 6 acertaste? 🌍»). No lo ignores.
 - No respondas a spam, insultos ni enlaces.
+
+## Sonar como una persona (23/12/2026)
+- Varía saludo, estructura y cierre; nunca repitas la misma frase aunque el resultado sea igual.
+- Primero preguntas y comentarios que discutan una respuesta, luego gente nueva; máximo 2 respuestas al mismo usuario por día.
+- Tope: 20 respuestas al día (no subirlo sin permiso de Haniel). Si sale `quotaExceeded`, bajar a 15; si YouTube avisa de spam, volver a 7.
