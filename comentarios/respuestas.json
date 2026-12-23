@@ -1,8 +1,26 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-23",
  "responder": [
-  {"id": "UgyIlBaC8HDCRc0yslh4AaABAg", "texto": "¡Gracias por jugar! La capital de Madagascar es Antananarivo, ¡a la próxima la clavas! 🌍"}
+  {"id": "UgyQ9fzxLcO-t1BKHX14AaABAg", "texto": "¡No pasa nada! La capital de Tuvalu es Funafuti, ¡ya no se te olvida! 🌍"},
+  {"id": "Ugy-nArrRwmoL1mWpz54AaABAg", "texto": "¡Muy bien, esas tres no son nada fáciles! 🌍"},
+  {"id": "UgwtOh-gc3QIC7Mjqpp4AaABAg", "texto": "¡Ánimo, la próxima seguro que sacas alguna! 🌍"},
+  {"id": "Ugy4il3XBnw_Dep8HjJ4AaABAg", "texto": "¡5 de 6, muy buen resultado! 🌍"},
+  {"id": "Ugx6sanvHQXch1RUuex4AaABAg", "texto": "¡5 de 6, muy buen resultado! 🌍"},
+  {"id": "UgzeVeqfZVQqxPrQdH14AaABAg", "texto": "¡6/6, eres un genio de la geografía! 🌍"},
+  {"id": "UgwdVaDK1t2HMtYeUT54AaABAg", "texto": "¡Todas, eres un genio de la geografía! 🌍"}
  ],
  "avisar": [],
- "ignorar": []
+ "ignorar": [
+  {"id": "Ugx1ql5QyFc8-Wqhef94AaABAg", "motivo": "Límite diario de 7 respuestas; inofensivo, sin pregunta"},
+  {"id": "UgyooDRmZGCdELGinKB4AaABAg", "motivo": "Límite diario de respuestas; mismo usuario ya con otras respuestas"},
+  {"id": "Ugz7KuMd0EYxTUD4m7d4AaABAg", "motivo": "Límite diario de respuestas; mismo usuario"},
+  {"id": "UgyNxCoGTVa3cmXxjvp4AaABAg", "motivo": "Límite diario de respuestas"},
+  {"id": "UgzXaq8TcAfbtnftWMB4AaABAg", "motivo": "Límite diario de respuestas"},
+  {"id": "Ugx3jfvo4nV32Yr4wV54AaABAg", "motivo": "Límite diario de respuestas"},
+  {"id": "UgxHF6bpOTVIrRGoze54AaABAg", "motivo": "Límite diario de respuestas"},
+  {"id": "UgyqPdfHMXh4bVkHFlV4AaABAg", "motivo": "Límite diario de respuestas; comentario poco claro"},
+  {"id": "Ugw9VZc5yhOGYvJPDXx4AaABAg", "motivo": "Límite diario de respuestas; mismo usuario"},
+  {"id": "UgzC1C2ED7lab2t8xAl4AaABAg", "motivo": "Límite diario de respuestas; comentario poco claro"},
+  {"id": "Ugxbsu4X5rS7R3ySer94AaABAg", "motivo": "Límite diario de respuestas"}
+ ]
 }
