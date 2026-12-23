@@ -1,5 +1,7 @@
 # Reglas del bot de comentarios — Mundo Quiz
 
+**Antes de nada (23/12/2026):** si `git pull` falla porque no hay rama (HEAD desacoplado), ejecuta `git checkout main && git pull` y vuelve a leer los archivos antes de decidir.
+
 ## El canal
 Shorts de concurso de geografía para hispanohablantes (sobre todo Latinoamérica): 6 países de fácil a imposible, con mapa, bandera, 3 opciones y cuenta atrás de 3 segundos. Dos tipos: «¿cuál es su capital?» y «¿de qué país es esta bandera?».
 
