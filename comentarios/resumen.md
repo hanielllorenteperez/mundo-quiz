@@ -38,3 +38,18 @@ Yo siempre soy un genio de paises._ — [ver](https://www.youtube.com/watch?v=KO
 
 - **@NildaAvendaño-b5t** en «¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts»: _Acerté 6 ❤_ — [ver](https://www.youtube.com/watch?v=kf0YpYKp6rk&lc=UgwJ-ADUwQIg1ebg1Z94AaABAg)
   - ➜ ¡Genial, 6/6! ¡Eres una estrella de la geografía! 🌟
+
+### Pasada de las 22:52 UTC
+
+## 💬 Respondidos (5)
+
+- **@GaelGael-p2w** en «Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts»: _Todas estuve bien_ — [ver](https://www.youtube.com/watch?v=CNIIqfaQgeA&lc=Ugx1ql5QyFc8-Wqhef94AaABAg)
+  - ➜ ¡Genial, 6/6! 🌟
+- **@nosequeponer-r2y** en «Si aciertas las 6 capitales, sabes mucho 🧠 #shorts»: _TODAS_ — [ver](https://www.youtube.com/watch?v=TwLzYHeQGCQ&lc=UgyNxCoGTVa3cmXxjvp4AaABAg)
+  - ➜ ¡Impresionante, 6/6! 🎉
+- **@nosequeponer-r2y** en «6 capitales, 3 segundos cada una ⏱️ #shorts»: _Los logre todos_ — [ver](https://www.youtube.com/watch?v=Pjst8SsPg20&lc=UgzXaq8TcAfbtnftWMB4AaABAg)
+  - ➜ ¡Perfecto, acertaste las 6! 🚀
+- **@Artepiccolo_Manualidades** en «De Rusia a Granada: ¿sabes sus capitales? 🌎 #shorts»: _Todas y solo sabiendo la de rusia_ — [ver](https://www.youtube.com/watch?v=GFcV8V7ptds&lc=Ugx3jfvo4nV32Yr4wV54AaABAg)
+  - ➜ ¡Excelente, 6/6! 🙌
+- **@NataliaIncandela** en «Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts»: _Tuvo te fácil😂😂😂😂_ — [ver](https://www.youtube.com/watch?v=2ZLDzTe24ok&lc=UgxHF6bpOTVIrRGoze54AaABAg)
+  - ➜ ¡Gracias por jugar! ¿Cuántas de las 6 acertaste? 🌍
