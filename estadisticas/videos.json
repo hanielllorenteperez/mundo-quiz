@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-23T19:17:44Z",
+ "leido": "2026-12-23T19:35:10Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 61,
   "suscriptores_ocultos": false,
   "vistas": 42739,
-  "videos": 72
+  "videos": 73
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -631,7 +631,7 @@
   "BeOCOV3_63Y": {
    "titulo": "La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 995,
+   "vistas": 994,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -698,7 +698,7 @@
   "XaY17BRID0I": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? #shorts",
    "visible": "public",
-   "vistas": 1597,
+   "vistas": 1573,
    "likes": 22,
    "comentarios": 0,
    "ultimos": []
@@ -714,7 +714,7 @@
   "FPR0fwypcQM": {
    "titulo": "Reto Asia: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1278,
+   "vistas": 1277,
    "likes": 22,
    "comentarios": 0,
    "ultimos": []
@@ -738,7 +738,7 @@
   "EYtv_ooQln0": {
    "titulo": "Casi nadie sabe la capital de Kirguistán 🤯 #shorts",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -746,7 +746,7 @@
   "z_9pI-xkcTA": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1172,
+   "vistas": 1177,
    "likes": 13,
    "comentarios": 0,
    "ultimos": []
@@ -814,7 +814,7 @@
   "TatX46kS8BM": {
    "titulo": "De Ecuador a Guinea-Bisáu: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 8,
    "likes": 1,
    "comentarios": 1,
    "ultimos": [
@@ -832,7 +832,7 @@
   "PhspqSw-l8o": {
    "titulo": "Reto África: 6 banderas en 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 822,
+   "vistas": 835,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -840,7 +840,7 @@
   "_CSx58LgK9w": {
    "titulo": "Casi nadie sabe la capital de Palaos 🤯 #shorts",
    "visible": "public",
-   "vistas": 785,
+   "vistas": 807,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -873,7 +873,7 @@
   },
   "kf0YpYKp6rk": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
