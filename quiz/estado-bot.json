@@ -1,6 +1,7 @@
 {
  "ciclo": 1,
  "usadas": [
+  "bandera:ad",
   "bandera:ae",
   "bandera:af",
   "bandera:ag",
@@ -60,6 +61,7 @@
   "bandera:ga",
   "bandera:gb",
   "bandera:gd",
+  "bandera:ge",
   "bandera:gh",
   "bandera:gm",
   "bandera:gn",
@@ -83,6 +85,7 @@
   "bandera:jp",
   "bandera:ke",
   "bandera:kg",
+  "bandera:kh",
   "bandera:ki",
   "bandera:km",
   "bandera:kn",
@@ -120,10 +123,12 @@
   "bandera:my",
   "bandera:mz",
   "bandera:na",
+  "bandera:ne",
   "bandera:ng",
   "bandera:ni",
   "bandera:nl",
   "bandera:no",
+  "bandera:np",
   "bandera:nz",
   "bandera:om",
   "bandera:pa",
@@ -136,6 +141,7 @@
   "bandera:pw",
   "bandera:py",
   "bandera:qa",
+  "bandera:ro",
   "bandera:rs",
   "bandera:ru",
   "bandera:rw",
@@ -208,6 +214,7 @@
   "capital:bt",
   "capital:bw",
   "capital:by",
+  "capital:bz",
   "capital:ca",
   "capital:cd",
   "capital:cf",
@@ -262,6 +269,7 @@
   "capital:is",
   "capital:it",
   "capital:jm",
+  "capital:jo",
   "capital:jp",
   "capital:ke",
   "capital:kg",
@@ -281,6 +289,8 @@
   "capital:ls",
   "capital:lt",
   "capital:lu",
+  "capital:lv",
+  "capital:ly",
   "capital:ma",
   "capital:mc",
   "capital:md",
@@ -318,6 +328,7 @@
   "capital:pw",
   "capital:py",
   "capital:qa",
+  "capital:ro",
   "capital:rs",
   "capital:ru",
   "capital:rw",
@@ -329,6 +340,7 @@
   "capital:si",
   "capital:sl",
   "capital:sm",
+  "capital:so",
   "capital:sr",
   "capital:ss",
   "capital:sv",
@@ -1602,6 +1614,108 @@
    "url": "https://youtube.com/shorts/5jn27jS6SSg",
    "modo": "programado",
    "publica": "2026-12-23T16:30:00.000Z"
+  },
+  {
+   "nombre": "m20261223-1558-1",
+   "fecha": "2026-12-23T16:43:02.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Venezuela",
+    "Bélgica",
+    "Nepal",
+    "Níger",
+    "San Cristóbal y Nieves",
+    "Eritrea"
+   ],
+   "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
+   "url": "https://youtube.com/shorts/kf0YpYKp6rk",
+   "modo": "programado",
+   "publica": "2026-12-23T19:30:00.000Z"
+  },
+  {
+   "nombre": "m20261223-1558-2",
+   "fecha": "2026-12-23T16:43:05.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Italia",
+    "Vaticano",
+    "Rumanía",
+    "Letonia",
+    "Liechtenstein",
+    "Macedonia del Norte"
+   ],
+   "titulo": "Especial Europa: ¿sabes la capital de Letonia? 🤔 #shorts",
+   "url": "https://youtube.com/shorts/ezfqNwowFBc",
+   "modo": "programado",
+   "publica": "2026-12-23T22:30:00.000Z"
+  },
+  {
+   "nombre": "m20261223-1558-3",
+   "fecha": "2026-12-23T16:43:07.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Japón",
+    "Marruecos",
+    "Andorra",
+    "Camboya",
+    "Chad",
+    "Kiribati"
+   ],
+   "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
+   "url": "https://youtube.com/shorts/_onTS9YtXNY",
+   "modo": "programado",
+   "publica": "2026-12-24T00:30:00.000Z"
+  },
+  {
+   "nombre": "m20261223-1558-4",
+   "fecha": "2026-12-23T16:43:10.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Reino Unido",
+    "Polonia",
+    "Jordania",
+    "Somalia",
+    "Montenegro",
+    "Moldavia"
+   ],
+   "titulo": "De Reino Unido a Moldavia: ¿sabes sus capitales? 🌎 #shorts",
+   "url": "https://youtube.com/shorts/DAQ4HGi7_Aw",
+   "modo": "programado",
+   "publica": "2026-12-24T02:30:00.000Z"
+  },
+  {
+   "nombre": "m20261223-1558-5",
+   "fecha": "2026-12-23T16:43:13.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Italia",
+    "Honduras",
+    "Rumanía",
+    "Georgia",
+    "Vanuatu",
+    "Turkmenistán"
+   ],
+   "titulo": "La última bandera casi nadie la sabe 🤯 #shorts",
+   "url": "https://youtube.com/shorts/50UKfRrTW4Y",
+   "modo": "programado",
+   "publica": "2026-12-24T13:30:00.000Z"
+  },
+  {
+   "nombre": "m20261223-1558-6",
+   "fecha": "2026-12-23T16:43:16.000Z",
+   "tema": "capital",
+   "palabras": [
+    "España",
+    "Suecia",
+    "Libia",
+    "Belice",
+    "Gambia",
+    "Montenegro"
+   ],
+   "titulo": "Casi nadie sabe la capital de Montenegro 🤯 #shorts",
+   "url": "https://youtube.com/shorts/zZyNGtcCl_4",
+   "modo": "programado",
+   "publica": "2026-12-24T16:30:00.000Z"
   }
  ]
 }

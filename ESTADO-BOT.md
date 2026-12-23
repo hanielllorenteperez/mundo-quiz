@@ -130,3 +130,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 ### 2026-12-22 20:59 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51165479698)
 - Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts → https://youtube.com/shorts/CIZhS1vLXTU (público el 2026-12-23T13:30:00.000Z UTC)
 - ¿Y la capital de Jamaica? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/5jn27jS6SSg (público el 2026-12-23T16:30:00.000Z UTC)
+
+### 2026-12-23 16:43 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51375444617)
+- ¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts → https://youtube.com/shorts/kf0YpYKp6rk (público el 2026-12-23T19:30:00.000Z UTC)
+- Especial Europa: ¿sabes la capital de Letonia? 🤔 #shorts → https://youtube.com/shorts/ezfqNwowFBc (público el 2026-12-23T22:30:00.000Z UTC)
+- Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts → https://youtube.com/shorts/_onTS9YtXNY (público el 2026-12-24T00:30:00.000Z UTC)
+- De Reino Unido a Moldavia: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/DAQ4HGi7_Aw (público el 2026-12-24T02:30:00.000Z UTC)
+- La última bandera casi nadie la sabe 🤯 #shorts → https://youtube.com/shorts/50UKfRrTW4Y (público el 2026-12-24T13:30:00.000Z UTC)
+- Casi nadie sabe la capital de Montenegro 🤯 #shorts → https://youtube.com/shorts/zZyNGtcCl_4 (público el 2026-12-24T16:30:00.000Z UTC)
