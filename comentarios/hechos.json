@@ -53,5 +53,95 @@
   "accion": "respondido",
   "fecha": "2026-12-15",
   "texto": "¡Gracias por jugar! La capital de Madagascar es Antananarivo, ¡a la próxima la clavas! 🌍"
+ },
+ "UgyQ9fzxLcO-t1BKHX14AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡No pasa nada! La capital de Tuvalu es Funafuti, ¡ya no se te olvida! 🌍"
+ },
+ "Ugy-nArrRwmoL1mWpz54AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡Muy bien, esas tres no son nada fáciles! 🌍"
+ },
+ "UgwtOh-gc3QIC7Mjqpp4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡Ánimo, la próxima seguro que sacas alguna! 🌍"
+ },
+ "Ugy4il3XBnw_Dep8HjJ4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡5 de 6, muy buen resultado! 🌍"
+ },
+ "Ugx6sanvHQXch1RUuex4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡5 de 6, muy buen resultado! 🌍"
+ },
+ "UgzeVeqfZVQqxPrQdH14AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡6/6, eres un genio de la geografía! 🌍"
+ },
+ "UgwdVaDK1t2HMtYeUT54AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-23",
+  "texto": "¡Todas, eres un genio de la geografía! 🌍"
+ },
+ "Ugx1ql5QyFc8-Wqhef94AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de 7 respuestas; inofensivo, sin pregunta"
+ },
+ "UgyooDRmZGCdELGinKB4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas; mismo usuario ya con otras respuestas"
+ },
+ "Ugz7KuMd0EYxTUD4m7d4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas; mismo usuario"
+ },
+ "UgyNxCoGTVa3cmXxjvp4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas"
+ },
+ "UgzXaq8TcAfbtnftWMB4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas"
+ },
+ "Ugx3jfvo4nV32Yr4wV54AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas"
+ },
+ "UgxHF6bpOTVIrRGoze54AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas"
+ },
+ "UgyqPdfHMXh4bVkHFlV4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas; comentario poco claro"
+ },
+ "Ugw9VZc5yhOGYvJPDXx4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas; mismo usuario"
+ },
+ "UgzC1C2ED7lab2t8xAl4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas; comentario poco claro"
+ },
+ "Ugxbsu4X5rS7R3ySer94AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-23",
+  "motivo": "Límite diario de respuestas"
  }
 }
