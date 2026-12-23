@@ -31,3 +31,10 @@ Yo siempre soy un genio de paises._ — [ver](https://www.youtube.com/watch?v=KO
 - **@NildaAvendaño-b5t** en «¿Sabes la capital de San Cristóbal y Nieves? 🌍 ¿Llegas a la 6? #shorts»: _Lo acerté 6_ — [ver](https://www.youtube.com/watch?v=b3cTmUYvm64&lc=Ugw9VZc5yhOGYvJPDXx4AaABAg) (Límite diario de respuestas; mismo usuario)
 - **@abdieljimenez5871** en «Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts»: _Portal_ — [ver](https://www.youtube.com/watch?v=2ZLDzTe24ok&lc=UgzC1C2ED7lab2t8xAl4AaABAg) (Límite diario de respuestas; comentario poco claro)
 - **@eleazarvelascogaytán626** en «Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts»: _Bro soy un genio,adivine todas🗿🔥_ — [ver](https://www.youtube.com/watch?v=-BxysdetwlE&lc=Ugxbsu4X5rS7R3ySer94AaABAg) (Límite diario de respuestas)
+
+### Pasada de las 22:27 UTC
+
+## 💬 Respondidos (1)
+
+- **@NildaAvendaño-b5t** en «¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts»: _Acerté 6 ❤_ — [ver](https://www.youtube.com/watch?v=kf0YpYKp6rk&lc=UgwJ-ADUwQIg1ebg1Z94AaABAg)
+  - ➜ ¡Genial, 6/6! ¡Eres una estrella de la geografía! 🌟
