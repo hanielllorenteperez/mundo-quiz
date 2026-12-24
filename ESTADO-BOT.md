@@ -138,3 +138,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - De Reino Unido a Moldavia: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/DAQ4HGi7_Aw (público el 2026-12-24T02:30:00.000Z UTC)
 - La última bandera casi nadie la sabe 🤯 #shorts → https://youtube.com/shorts/50UKfRrTW4Y (público el 2026-12-24T13:30:00.000Z UTC)
 - Casi nadie sabe la capital de Montenegro 🤯 #shorts → https://youtube.com/shorts/zZyNGtcCl_4 (público el 2026-12-24T16:30:00.000Z UTC)
+
+### 2026-12-24 16:36 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51619282806)
+- Reto África: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts → https://youtube.com/shorts/aUoSV1cDTJY (público el 2026-12-24T19:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Laos? 🏁 #shorts → https://youtube.com/shorts/lGFB4s5ME0w (público el 2026-12-24T22:30:00.000Z UTC)
+- Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/WMlJtRZF4vU (público el 2026-12-25T00:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Eritrea? 🏁 #shorts → https://youtube.com/shorts/sVYlOfb39Ps (público el 2026-12-25T02:30:00.000Z UTC)
+- ¿Ojo de experto? Adivina las banderas 👀 (sin opciones) #shorts → https://youtube.com/shorts/Zrm41Ekk_v8 (público el 2026-12-25T13:30:00.000Z UTC)
+- Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/92WITgnNZU0 (público el 2026-12-25T16:30:00.000Z UTC)

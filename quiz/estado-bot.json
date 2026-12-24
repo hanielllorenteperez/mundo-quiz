@@ -32,6 +32,7 @@
   "bandera:cd",
   "bandera:cf",
   "bandera:cg",
+  "bandera:ch",
   "bandera:ci",
   "bandera:cl",
   "bandera:cm",
@@ -148,6 +149,7 @@
   "bandera:sa",
   "bandera:sb",
   "bandera:sc",
+  "bandera:sd",
   "bandera:se",
   "bandera:sg",
   "bandera:si",
@@ -277,6 +279,7 @@
   "capital:ki",
   "capital:km",
   "capital:kn",
+  "capital:kp",
   "capital:kr",
   "capital:kw",
   "capital:kz",
@@ -335,14 +338,17 @@
   "capital:sa",
   "capital:sb",
   "capital:sc",
+  "capital:sd",
   "capital:se",
   "capital:sg",
   "capital:si",
   "capital:sl",
   "capital:sm",
+  "capital:sn",
   "capital:so",
   "capital:sr",
   "capital:ss",
+  "capital:st",
   "capital:sv",
   "capital:sy",
   "capital:td",
@@ -1716,6 +1722,108 @@
    "url": "https://youtube.com/shorts/zZyNGtcCl_4",
    "modo": "programado",
    "publica": "2026-12-24T16:30:00.000Z"
+  },
+  {
+   "nombre": "m20261224-1555-1",
+   "fecha": "2026-12-24T16:36:24.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Egipto",
+    "Kenia",
+    "Sudáfrica",
+    "Sudán",
+    "Guinea-Bisáu",
+    "Cabo Verde"
+   ],
+   "titulo": "Reto África: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts",
+   "url": "https://youtube.com/shorts/aUoSV1cDTJY",
+   "modo": "programado",
+   "publica": "2026-12-24T19:30:00.000Z"
+  },
+  {
+   "nombre": "m20261224-1555-2",
+   "fecha": "2026-12-24T16:36:27.000Z",
+   "tema": "capital",
+   "palabras": [
+    "República Dominicana",
+    "Dinamarca",
+    "Corea del Norte",
+    "Santo Tomé y Príncipe",
+    "Liechtenstein",
+    "Laos"
+   ],
+   "titulo": "Capitales: ¿llegas hasta Laos? 🏁 #shorts",
+   "url": "https://youtube.com/shorts/lGFB4s5ME0w",
+   "modo": "programado",
+   "publica": "2026-12-24T22:30:00.000Z"
+  },
+  {
+   "nombre": "m20261224-1555-3",
+   "fecha": "2026-12-24T16:36:30.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Rusia",
+    "Marruecos",
+    "Suiza",
+    "Camerún",
+    "Togo",
+    "Benín"
+   ],
+   "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
+   "url": "https://youtube.com/shorts/WMlJtRZF4vU",
+   "modo": "programado",
+   "publica": "2026-12-25T00:30:00.000Z"
+  },
+  {
+   "nombre": "m20261224-1555-4",
+   "fecha": "2026-12-24T16:36:34.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Japón",
+    "Vaticano",
+    "Senegal",
+    "Sudán",
+    "Islas Marshall",
+    "Eritrea"
+   ],
+   "titulo": "Capitales: ¿llegas hasta Eritrea? 🏁 #shorts",
+   "url": "https://youtube.com/shorts/sVYlOfb39Ps",
+   "modo": "programado",
+   "publica": "2026-12-25T02:30:00.000Z"
+  },
+  {
+   "nombre": "m20261224-1555-5",
+   "fecha": "2026-12-24T16:36:37.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Chile",
+    "Tailandia",
+    "Angola",
+    "Bahamas",
+    "Chad",
+    "Sierra Leona"
+   ],
+   "titulo": "¿Ojo de experto? Adivina las banderas 👀 (sin opciones) #shorts",
+   "url": "https://youtube.com/shorts/Zrm41Ekk_v8",
+   "modo": "programado",
+   "publica": "2026-12-25T13:30:00.000Z"
+  },
+  {
+   "nombre": "m20261224-1555-6",
+   "fecha": "2026-12-24T16:36:40.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Estados Unidos",
+    "Honduras",
+    "Haití",
+    "Trinidad y Tobago",
+    "Antigua y Barbuda",
+    "Santa Lucía"
+   ],
+   "titulo": "Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts",
+   "url": "https://youtube.com/shorts/92WITgnNZU0",
+   "modo": "programado",
+   "publica": "2026-12-25T16:30:00.000Z"
   }
  ]
 }
