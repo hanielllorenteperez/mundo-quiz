@@ -1,27 +1,28 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "responder": [
   {
-   "id": "Ugx1ql5QyFc8-Wqhef94AaABAg",
-   "texto": "¡Genial, 6/6! 🌟"
+   "id": "UgxichspB9dMVmpd6lF4AaABAg",
+   "texto": "¡Impresionante, 6 de 6! 🌍"
   },
   {
-   "id": "UgyNxCoGTVa3cmXxjvp4AaABAg",
-   "texto": "¡Impresionante, 6/6! 🎉"
+   "id": "UgxE3jB4DQErQC5IX054AaABAg",
+   "texto": "¡Ánimo, la próxima seguro que sacas más! 🌍"
   },
   {
-   "id": "UgzXaq8TcAfbtnftWMB4AaABAg",
-   "texto": "¡Perfecto, acertaste las 6! 🚀"
+   "id": "UgyqPdfHMXh4bVkHFlV4AaABAg",
+   "texto": "¡Gracias por tu apoyo! ¿Cuántas acertaste de las 6? 🌍"
   },
   {
-   "id": "Ugx3jfvo4nV32Yr4wV54AaABAg",
-   "texto": "¡Excelente, 6/6! 🙌"
-  },
-  {
-   "id": "UgxHF6bpOTVIrRGoze54AaABAg",
-   "texto": "¡Gracias por jugar! ¿Cuántas de las 6 acertaste? 🌍"
+   "id": "UgzC1C2ED7lab2t8xAl4AaABAg",
+   "texto": "¡Agradecemos tu comentario! Cuéntanos, ¿cuántas acertaste? 🌍"
   }
  ],
  "avisar": [],
- "ignorar": []
+ "ignorar": [
+  {
+   "id": "Ugw9VZc5yhOGYvJPDXx4AaABAg",
+   "motivo": "límite de respuestas al usuario"
+  }
+ ]
 }
