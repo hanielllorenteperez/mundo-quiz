@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-24T19:14:10Z",
+ "leido": "2026-12-24T19:30:26Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 67,
@@ -400,7 +400,7 @@
    "visible": "public",
    "vistas": 1060,
    "likes": 13,
-   "comentarios": 3,
+   "comentarios": 4,
    "ultimos": [
     {
      "autor": "@eleazarvelascogaytán626",
@@ -408,8 +408,8 @@
      "likes": 0,
      "fecha": "2026-12-17T02:44:01Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Qué bien, 6/6! 🎉"
     },
     {
      "autor": "@KurtRa",
@@ -850,7 +850,7 @@
   "_CSx58LgK9w": {
    "titulo": "Casi nadie sabe la capital de Palaos 🤯 #shorts",
    "visible": "public",
-   "vistas": 919,
+   "vistas": 915,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
