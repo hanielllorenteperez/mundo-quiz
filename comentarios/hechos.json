@@ -153,5 +153,17 @@
   "accion": "ignorado",
   "fecha": "2026-12-24",
   "motivo": "límite de respuestas al usuario"
+ },
+ "Ugxbsu4X5rS7R3ySer94AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-24",
+  "texto": "¡Qué bien, 6/6! 🎉",
+  "autor": "@eleazarvelascogaytán626"
+ },
+ "Ugz7KuMd0EYxTUD4m7d4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-24",
+  "texto": "¡Fantástico, 6 aciertos! 🎉",
+  "autor": "@NildaAvendaño-b5t"
  }
 }

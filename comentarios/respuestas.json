@@ -2,27 +2,14 @@
  "fecha": "2026-12-24",
  "responder": [
   {
-   "id": "UgxichspB9dMVmpd6lF4AaABAg",
-   "texto": "¡Impresionante, 6 de 6! 🌍"
+   "id": "Ugxbsu4X5rS7R3ySer94AaABAg",
+   "texto": "¡Qué bien, 6/6! 🎉"
   },
   {
-   "id": "UgxE3jB4DQErQC5IX054AaABAg",
-   "texto": "¡Ánimo, la próxima seguro que sacas más! 🌍"
-  },
-  {
-   "id": "UgyqPdfHMXh4bVkHFlV4AaABAg",
-   "texto": "¡Gracias por tu apoyo! ¿Cuántas acertaste de las 6? 🌍"
-  },
-  {
-   "id": "UgzC1C2ED7lab2t8xAl4AaABAg",
-   "texto": "¡Agradecemos tu comentario! Cuéntanos, ¿cuántas acertaste? 🌍"
+   "id": "Ugz7KuMd0EYxTUD4m7d4AaABAg",
+   "texto": "¡Fantástico, 6 aciertos! 🎉"
   }
  ],
  "avisar": [],
- "ignorar": [
-  {
-   "id": "Ugw9VZc5yhOGYvJPDXx4AaABAg",
-   "motivo": "límite de respuestas al usuario"
-  }
- ]
+ "ignorar": []
 }
