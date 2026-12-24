@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-24T11:26:10Z",
+ "leido": "2026-12-24T19:14:10Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 67,
   "suscriptores_ocultos": false,
-  "vistas": 44060,
-  "videos": 76
+  "vistas": 46181,
+  "videos": 78
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -19,7 +19,7 @@
   "0G73QlvRF2M": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1680,
+   "vistas": 1685,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -382,7 +382,7 @@
   "GD7fwGWU_ns": {
    "titulo": "Casi nadie sabe la capital de Cabo Verde 🤯 #shorts",
    "visible": "public",
-   "vistas": 14,
+   "vistas": 16,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -427,7 +427,7 @@
    "visible": "public",
    "vistas": 984,
    "likes": 13,
-   "comentarios": 3,
+   "comentarios": 4,
    "ultimos": [
     {
      "autor": "@NataliaIncandela",
@@ -444,8 +444,8 @@
      "likes": 0,
      "fecha": "2026-12-17T03:41:55Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Agradecemos tu comentario! Cuéntanos, ¿cuántas acertaste? 🌍"
     }
    ]
   },
@@ -496,7 +496,7 @@
    "visible": "public",
    "vistas": 1007,
    "likes": 15,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@PamelaLinarez-i7d",
@@ -504,15 +504,15 @@
      "likes": 0,
      "fecha": "2026-12-18T04:44:03Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Gracias por tu apoyo! ¿Cuántas acertaste de las 6? 🌍"
     }
    ]
   },
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1081,
+   "vistas": 1082,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -581,7 +581,7 @@
   "Pjst8SsPg20": {
    "titulo": "6 capitales, 3 segundos cada una ⏱️ #shorts",
    "visible": "public",
-   "vistas": 1055,
+   "vistas": 1057,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -714,7 +714,7 @@
   "FPR0fwypcQM": {
    "titulo": "Reto Asia: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1291,
+   "vistas": 1293,
    "likes": 22,
    "comentarios": 0,
    "ultimos": []
@@ -746,23 +746,33 @@
   "z_9pI-xkcTA": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1185,
-   "likes": 13,
+   "vistas": 1186,
+   "likes": 14,
    "comentarios": 0,
    "ultimos": []
   },
   "beSzJ5GsDhQ": {
    "titulo": "Especial Sudamérica: ¿sabes la capital de Guyana? 🤔 #shorts",
    "visible": "public",
-   "vistas": 1085,
+   "vistas": 1088,
    "likes": 13,
-   "comentarios": 0,
-   "ultimos": []
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@Pepito-c2w9i",
+     "texto": "Todas",
+     "likes": 1,
+     "fecha": "2026-12-24T13:10:01Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Impresionante, 6 de 6! 🌍"
+    }
+   ]
   },
   "KO9rOTftf5k": {
    "titulo": "Examen de banderas 📝 ¿Apruebas? #shorts",
    "visible": "public",
-   "vistas": 1259,
+   "vistas": 1263,
    "likes": 10,
    "comentarios": 5,
    "ultimos": [
@@ -832,7 +842,7 @@
   "PhspqSw-l8o": {
    "titulo": "Reto África: 6 banderas en 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 1012,
+   "vistas": 1017,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -840,7 +850,7 @@
   "_CSx58LgK9w": {
    "titulo": "Casi nadie sabe la capital de Palaos 🤯 #shorts",
    "visible": "public",
-   "vistas": 881,
+   "vistas": 919,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -848,14 +858,14 @@
   "CIZhS1vLXTU": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 897,
+   "vistas": 900,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
     {
      "autor": "@Pepito-c2w9i",
      "texto": "Todas😊",
-     "likes": 0,
+     "likes": 1,
      "fecha": "2026-12-23T14:52:05Z",
      "nuestro": false,
      "respondido": true,
@@ -892,7 +902,7 @@
   "ezfqNwowFBc": {
    "titulo": "Especial Europa: ¿sabes la capital de Letonia? 🤔 #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 12,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -900,7 +910,7 @@
   "_onTS9YtXNY": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 839,
+   "vistas": 875,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -908,9 +918,9 @@
   "DAQ4HGi7_Aw": {
    "titulo": "De Reino Unido a Moldavia: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 866,
-   "likes": 10,
-   "comentarios": 1,
+   "vistas": 888,
+   "likes": 11,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@momazosgeorge10",
@@ -918,14 +928,14 @@
      "likes": 0,
      "fecha": "2026-12-24T04:52:48Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Ánimo, la próxima seguro que sacas más! 🌍"
     }
    ]
   },
   "50UKfRrTW4Y": {
    "titulo": "La última bandera casi nadie la sabe 🤯 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -933,6 +943,54 @@
   },
   "zZyNGtcCl_4": {
    "titulo": "Casi nadie sabe la capital de Montenegro 🤯 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "aUoSV1cDTJY": {
+   "titulo": "Reto África: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "lGFB4s5ME0w": {
+   "titulo": "Capitales: ¿llegas hasta Laos? 🏁 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "WMlJtRZF4vU": {
+   "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "sVYlOfb39Ps": {
+   "titulo": "Capitales: ¿llegas hasta Eritrea? 🏁 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Zrm41Ekk_v8": {
+   "titulo": "¿Ojo de experto? Adivina las banderas 👀 (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "92WITgnNZU0": {
+   "titulo": "Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
