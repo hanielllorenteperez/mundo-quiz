@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-24T19:30:26Z",
+ "leido": "2026-12-25T01:45:49Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 67,
   "suscriptores_ocultos": false,
   "vistas": 46181,
-  "videos": 78
+  "videos": 81
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1082,
+   "vistas": 1083,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -698,7 +698,7 @@
   "XaY17BRID0I": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? #shorts",
    "visible": "public",
-   "vistas": 1609,
+   "vistas": 1610,
    "likes": 23,
    "comentarios": 0,
    "ultimos": []
@@ -714,7 +714,7 @@
   "FPR0fwypcQM": {
    "titulo": "Reto Asia: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1293,
+   "vistas": 1292,
    "likes": 22,
    "comentarios": 0,
    "ultimos": []
@@ -754,7 +754,7 @@
   "beSzJ5GsDhQ": {
    "titulo": "Especial Sudamérica: ¿sabes la capital de Guyana? 🤔 #shorts",
    "visible": "public",
-   "vistas": 1088,
+   "vistas": 1089,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -774,7 +774,7 @@
    "visible": "public",
    "vistas": 1263,
    "likes": 10,
-   "comentarios": 5,
+   "comentarios": 6,
    "ultimos": [
     {
      "autor": "@PASCUALCONDORI-pb1pk",
@@ -791,8 +791,8 @@
      "likes": 0,
      "fecha": "2026-12-22T16:13:35Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Fantástico, 6 aciertos! 🎉"
     },
     {
      "autor": "@Lisette-j1r",
@@ -826,7 +826,7 @@
    "visible": "public",
    "vistas": 9,
    "likes": 1,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@NildaAvendaño-b5t",
@@ -834,8 +834,8 @@
      "likes": 0,
      "fecha": "2026-12-22T22:40:43Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Bravo, 6 de 6! 🌟"
     }
    ]
   },
@@ -850,7 +850,7 @@
   "_CSx58LgK9w": {
    "titulo": "Casi nadie sabe la capital de Palaos 🤯 #shorts",
    "visible": "public",
-   "vistas": 915,
+   "vistas": 916,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -858,7 +858,7 @@
   "CIZhS1vLXTU": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 900,
+   "vistas": 903,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
@@ -902,7 +902,7 @@
   "ezfqNwowFBc": {
    "titulo": "Especial Europa: ¿sabes la capital de Letonia? 🤔 #shorts",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 17,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -910,7 +910,7 @@
   "_onTS9YtXNY": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 875,
+   "vistas": 877,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -918,7 +918,7 @@
   "DAQ4HGi7_Aw": {
    "titulo": "De Reino Unido a Moldavia: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 888,
+   "vistas": 891,
    "likes": 11,
    "comentarios": 2,
    "ultimos": [
@@ -951,7 +951,7 @@
   },
   "aUoSV1cDTJY": {
    "titulo": "Reto África: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -959,7 +959,7 @@
   },
   "lGFB4s5ME0w": {
    "titulo": "Capitales: ¿llegas hasta Laos? 🏁 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -967,9 +967,9 @@
   },
   "WMlJtRZF4vU": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
-   "likes": 0,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
