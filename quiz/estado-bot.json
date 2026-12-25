@@ -72,6 +72,7 @@
   "bandera:gw",
   "bandera:gy",
   "bandera:hn",
+  "bandera:hr",
   "bandera:ht",
   "bandera:hu",
   "bandera:id",
@@ -233,6 +234,7 @@
   "capital:cy",
   "capital:cz",
   "capital:de",
+  "capital:dj",
   "capital:dk",
   "capital:dm",
   "capital:do",
@@ -342,6 +344,7 @@
   "capital:se",
   "capital:sg",
   "capital:si",
+  "capital:sk",
   "capital:sl",
   "capital:sm",
   "capital:sn",
@@ -1824,6 +1827,108 @@
    "url": "https://youtube.com/shorts/92WITgnNZU0",
    "modo": "programado",
    "publica": "2026-12-25T16:30:00.000Z"
+  },
+  {
+   "nombre": "m20261225-1557-1",
+   "fecha": "2026-12-25T16:53:14.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Alemania",
+    "Tailandia",
+    "Croacia",
+    "Pakistán",
+    "Moldavia",
+    "Bután"
+   ],
+   "titulo": "6 banderas, 6 países, 3 segundos ⏱️ #shorts",
+   "url": "https://youtube.com/shorts/od9czhAHEag",
+   "modo": "programado",
+   "publica": "2026-12-25T19:30:00.000Z"
+  },
+  {
+   "nombre": "m20261225-1557-2",
+   "fecha": "2026-12-25T16:53:17.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Perú",
+    "Austria",
+    "Eslovaquia",
+    "Yibuti",
+    "Baréin",
+    "Benín"
+   ],
+   "titulo": "¿Y la capital de Eslovaquia? 🗺️ Reto de geografía #shorts",
+   "url": "https://youtube.com/shorts/EEIWeedA5Ec",
+   "modo": "programado",
+   "publica": "2026-12-25T22:30:00.000Z"
+  },
+  {
+   "nombre": "m20261225-1557-3",
+   "fecha": "2026-12-25T16:53:20.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Guatemala",
+    "Brasil",
+    "Rumanía",
+    "Ruanda",
+    "Tuvalu",
+    "Brunéi"
+   ],
+   "titulo": "¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts",
+   "url": "https://youtube.com/shorts/z7K1RSFZtLo",
+   "modo": "programado",
+   "publica": "2026-12-26T00:30:00.000Z"
+  },
+  {
+   "nombre": "m20261225-1557-4",
+   "fecha": "2026-12-25T16:53:23.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Venezuela",
+    "Finlandia",
+    "Catar",
+    "Madagascar",
+    "Liechtenstein",
+    "Botsuana"
+   ],
+   "titulo": "¿Sabes la capital de Botsuana? 🌍 6 capitales #shorts",
+   "url": "https://youtube.com/shorts/OBG5sZ2hDaE",
+   "modo": "programado",
+   "publica": "2026-12-26T02:30:00.000Z"
+  },
+  {
+   "nombre": "m20261225-1557-5",
+   "fecha": "2026-12-25T16:53:26.000Z",
+   "tema": "bandera",
+   "palabras": [
+    "Estados Unidos",
+    "Nicaragua",
+    "Jamaica",
+    "Belice",
+    "Santa Lucía",
+    "Barbados"
+   ],
+   "titulo": "Banderas de Norteamérica y el Caribe 🌍 ¿Cuántas reconoces? #shorts",
+   "url": "https://youtube.com/shorts/SQx_V13ptiw",
+   "modo": "programado",
+   "publica": "2026-12-26T13:30:00.000Z"
+  },
+  {
+   "nombre": "m20261225-1557-6",
+   "fecha": "2026-12-25T16:53:29.000Z",
+   "tema": "capital",
+   "palabras": [
+    "Estados Unidos",
+    "Corea del Sur",
+    "Nueva Zelanda",
+    "Trinidad y Tobago",
+    "Islas Marshall",
+    "Costa de Marfil"
+   ],
+   "titulo": "¿Capital de Trinidad y Tobago? 🤔 Tienes 3 segundos #shorts",
+   "url": "https://youtube.com/shorts/WmiecxQ8_LI",
+   "modo": "programado",
+   "publica": "2026-12-26T16:30:00.000Z"
   }
  ]
 }

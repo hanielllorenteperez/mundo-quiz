@@ -146,3 +146,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Capitales: ¿llegas hasta Eritrea? 🏁 #shorts → https://youtube.com/shorts/sVYlOfb39Ps (público el 2026-12-25T02:30:00.000Z UTC)
 - ¿Ojo de experto? Adivina las banderas 👀 (sin opciones) #shorts → https://youtube.com/shorts/Zrm41Ekk_v8 (público el 2026-12-25T13:30:00.000Z UTC)
 - Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/92WITgnNZU0 (público el 2026-12-25T16:30:00.000Z UTC)
+
+### 2026-12-25 16:53 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51810711604)
+- 6 banderas, 6 países, 3 segundos ⏱️ #shorts → https://youtube.com/shorts/od9czhAHEag (público el 2026-12-25T19:30:00.000Z UTC)
+- ¿Y la capital de Eslovaquia? 🗺️ Reto de geografía #shorts → https://youtube.com/shorts/EEIWeedA5Ec (público el 2026-12-25T22:30:00.000Z UTC)
+- ¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts → https://youtube.com/shorts/z7K1RSFZtLo (público el 2026-12-26T00:30:00.000Z UTC)
+- ¿Sabes la capital de Botsuana? 🌍 6 capitales #shorts → https://youtube.com/shorts/OBG5sZ2hDaE (público el 2026-12-26T02:30:00.000Z UTC)
+- Banderas de Norteamérica y el Caribe 🌍 ¿Cuántas reconoces? #shorts → https://youtube.com/shorts/SQx_V13ptiw (público el 2026-12-26T13:30:00.000Z UTC)
+- ¿Capital de Trinidad y Tobago? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/WmiecxQ8_LI (público el 2026-12-26T16:30:00.000Z UTC)
