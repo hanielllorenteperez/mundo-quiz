@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-25T01:45:49Z",
+ "leido": "2026-12-25T02:32:08Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 67,
   "suscriptores_ocultos": false,
   "vistas": 46181,
-  "videos": 81
+  "videos": 82
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -975,7 +975,7 @@
   },
   "sVYlOfb39Ps": {
    "titulo": "Capitales: ¿llegas hasta Eritrea? 🏁 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
