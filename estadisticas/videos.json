@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-25T11:29:41Z",
+ "leido": "2026-12-25T18:58:54Z",
  "canal": {
   "nombre": "Mundo Quiz",
-  "suscriptores": 67,
+  "suscriptores": 68,
   "suscriptores_ocultos": false,
-  "vistas": 46263,
-  "videos": 82
+  "vistas": 46272,
+  "videos": 84
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -452,7 +452,7 @@
   "-Z6oHL10xmo": {
    "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 1028,
+   "vistas": 1029,
    "likes": 22,
    "comentarios": 2,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1087,
+   "vistas": 1089,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -910,7 +910,7 @@
   "_onTS9YtXNY": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 877,
+   "vistas": 876,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -960,7 +960,7 @@
   "lGFB4s5ME0w": {
    "titulo": "Capitales: ¿llegas hasta Laos? 🏁 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -983,14 +983,62 @@
   },
   "Zrm41Ekk_v8": {
    "titulo": "¿Ojo de experto? Adivina las banderas 👀 (sin opciones) #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "92WITgnNZU0": {
    "titulo": "Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "od9czhAHEag": {
+   "titulo": "6 banderas, 6 países, 3 segundos ⏱️ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "EEIWeedA5Ec": {
+   "titulo": "¿Y la capital de Eslovaquia? 🗺️ Reto de geografía #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "z7K1RSFZtLo": {
+   "titulo": "¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "OBG5sZ2hDaE": {
+   "titulo": "¿Sabes la capital de Botsuana? 🌍 6 capitales #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "SQx_V13ptiw": {
+   "titulo": "Banderas de Norteamérica y el Caribe 🌍 ¿Cuántas reconoces? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "WmiecxQ8_LI": {
+   "titulo": "¿Capital de Trinidad y Tobago? 🤔 Tienes 3 segundos #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
