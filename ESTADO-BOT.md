@@ -160,3 +160,7 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Capitales: ¿llegas hasta Bután? 🏁 #shorts → https://youtube.com/shorts/EAddXaNiuc8 (público el 2026-12-26T22:30:00.000Z UTC)
 - ¿Cuántas banderas del mundo conoces? 🚩 #shorts → https://youtube.com/shorts/WP7zKgf0kZs (público el 2026-12-27T00:30:00.000Z UTC)
 - Especial Sudamérica: ¿sabes la capital de Surinam? 🤔 #shorts → https://youtube.com/shorts/FVUkdYWAseU (público el 2026-12-27T02:30:00.000Z UTC)
+
+### 2026-12-26 17:09 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51978010166)
+- Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts → https://youtube.com/shorts/7hMrNbJ65G0 (público el 2026-12-27T13:30:00.000Z UTC)
+- De Colombia a Turkmenistán: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/w-kRwYLcnPg (público el 2026-12-27T16:30:00.000Z UTC)
