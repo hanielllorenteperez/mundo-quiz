@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T18:03:42Z",
+ "leido": "2026-12-26T22:24:00Z",
  "canal": {
   "nombre": "Mundo Quiz",
-  "suscriptores": 68,
+  "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46306,
-  "videos": 90
+  "videos": 91
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1100,
+   "vistas": 1101,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -918,7 +918,7 @@
   "DAQ4HGi7_Aw": {
    "titulo": "De Reino Unido a Moldavia: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 893,
+   "vistas": 892,
    "likes": 11,
    "comentarios": 2,
    "ultimos": [
@@ -992,7 +992,7 @@
   "92WITgnNZU0": {
    "titulo": "Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1000,7 +1000,7 @@
   "od9czhAHEag": {
    "titulo": "6 banderas, 6 países, 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1032,7 +1032,7 @@
   "SQx_V13ptiw": {
    "titulo": "Banderas de Norteamérica y el Caribe 🌍 ¿Cuántas reconoces? #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1047,7 +1047,7 @@
   },
   "tOqI1QGoa8I": {
    "titulo": "¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
