@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T10:57:06Z",
+ "leido": "2026-12-26T17:50:00Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 68,
   "suscriptores_ocultos": false,
-  "vistas": 46294,
-  "videos": 88
+  "vistas": 46306,
+  "videos": 90
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -19,7 +19,7 @@
   "0G73QlvRF2M": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1685,
+   "vistas": 1686,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1099,
+   "vistas": 1100,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -1031,14 +1031,62 @@
   },
   "SQx_V13ptiw": {
    "titulo": "Banderas de Norteamérica y el Caribe 🌍 ¿Cuántas reconoces? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "WmiecxQ8_LI": {
    "titulo": "¿Capital de Trinidad y Tobago? 🤔 Tienes 3 segundos #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "tOqI1QGoa8I": {
+   "titulo": "¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "EAddXaNiuc8": {
+   "titulo": "Capitales: ¿llegas hasta Bután? 🏁 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "WP7zKgf0kZs": {
+   "titulo": "¿Cuántas banderas del mundo conoces? 🚩 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "FVUkdYWAseU": {
+   "titulo": "Especial Sudamérica: ¿sabes la capital de Surinam? 🤔 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "7hMrNbJ65G0": {
+   "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "w-kRwYLcnPg": {
+   "titulo": "De Colombia a Turkmenistán: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
