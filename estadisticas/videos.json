@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T22:24:00Z",
+ "leido": "2026-12-26T22:46:35Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46306,
-  "videos": 91
+  "videos": 92
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -452,7 +452,7 @@
   "-Z6oHL10xmo": {
    "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 1029,
+   "vistas": 1030,
    "likes": 22,
    "comentarios": 2,
    "ultimos": [
@@ -1055,7 +1055,7 @@
   },
   "EAddXaNiuc8": {
    "titulo": "Capitales: ¿llegas hasta Bután? 🏁 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
