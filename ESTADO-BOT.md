@@ -154,3 +154,9 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Sabes la capital de Botsuana? 🌍 6 capitales #shorts → https://youtube.com/shorts/OBG5sZ2hDaE (público el 2026-12-26T02:30:00.000Z UTC)
 - Banderas de Norteamérica y el Caribe 🌍 ¿Cuántas reconoces? #shorts → https://youtube.com/shorts/SQx_V13ptiw (público el 2026-12-26T13:30:00.000Z UTC)
 - ¿Capital de Trinidad y Tobago? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/WmiecxQ8_LI (público el 2026-12-26T16:30:00.000Z UTC)
+
+### 2026-12-26 15:58 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51966555430)
+- ¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts → https://youtube.com/shorts/tOqI1QGoa8I (público el 2026-12-26T19:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Bután? 🏁 #shorts → https://youtube.com/shorts/EAddXaNiuc8 (público el 2026-12-26T22:30:00.000Z UTC)
+- ¿Cuántas banderas del mundo conoces? 🚩 #shorts → https://youtube.com/shorts/WP7zKgf0kZs (público el 2026-12-27T00:30:00.000Z UTC)
+- Especial Sudamérica: ¿sabes la capital de Surinam? 🤔 #shorts → https://youtube.com/shorts/FVUkdYWAseU (público el 2026-12-27T02:30:00.000Z UTC)
