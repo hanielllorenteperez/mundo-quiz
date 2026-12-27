@@ -164,3 +164,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 ### 2026-12-26 17:09 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/51978010166)
 - Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts → https://youtube.com/shorts/7hMrNbJ65G0 (público el 2026-12-27T13:30:00.000Z UTC)
 - De Colombia a Turkmenistán: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/w-kRwYLcnPg (público el 2026-12-27T16:30:00.000Z UTC)
+
+### 2026-12-27 16:13 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52131347639)
+- ¿Ojo de experto? Adivina las banderas 👀 #shorts → https://youtube.com/shorts/D7XstA8FUE0 (público el 2026-12-27T19:30:00.000Z UTC)
+- ¿Sabes la capital de Uzbekistán? 🌍 6 capitales #shorts → https://youtube.com/shorts/QXiCjSXRij4 (público el 2026-12-27T22:30:00.000Z UTC)
+- Reto Norteamérica y el Caribe: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts → https://youtube.com/shorts/dJRfLdoIhNs (público el 2026-12-28T00:30:00.000Z UTC)
+- Examen de geografía: capitales del mundo 📝 #shorts → https://youtube.com/shorts/ueS531AR7qc (público el 2026-12-28T02:30:00.000Z UTC)
+- Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? #shorts → https://youtube.com/shorts/fB2boJ_e0wY (público el 2026-12-28T13:30:00.000Z UTC)
+- ¿Capital de Mongolia? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/TzNQCOZHjg0 (público el 2026-12-28T16:30:00.000Z UTC)
