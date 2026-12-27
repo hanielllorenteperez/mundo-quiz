@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T07:09:19Z",
+ "leido": "2026-12-27T13:56:44Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46352,
-  "videos": 94
+  "videos": 95
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1103,
+   "vistas": 1104,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -1056,7 +1056,7 @@
   "EAddXaNiuc8": {
    "titulo": "Capitales: ¿llegas hasta Bután? 🏁 #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1079,7 +1079,7 @@
   },
   "7hMrNbJ65G0": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
