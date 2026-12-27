@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T22:46:35Z",
+ "leido": "2026-12-27T06:30:53Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
-  "vistas": 46306,
-  "videos": 92
+  "vistas": 46352,
+  "videos": 94
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -382,7 +382,7 @@
   "GD7fwGWU_ns": {
    "titulo": "Casi nadie sabe la capital de Cabo Verde 🤯 #shorts",
    "visible": "public",
-   "vistas": 16,
+   "vistas": 17,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -452,7 +452,7 @@
   "-Z6oHL10xmo": {
    "titulo": "De República Dominicana a Guinea: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 1030,
+   "vistas": 1031,
    "likes": 22,
    "comentarios": 2,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1101,
+   "vistas": 1103,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -599,7 +599,7 @@
   "hFlPwBuHcfc": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1543,
+   "vistas": 1544,
    "likes": 20,
    "comentarios": 0,
    "ultimos": []
@@ -910,7 +910,7 @@
   "_onTS9YtXNY": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 876,
+   "vistas": 875,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -984,7 +984,7 @@
   "Zrm41Ekk_v8": {
    "titulo": "¿Ojo de experto? Adivina las banderas 👀 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 8,
+   "vistas": 11,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -992,7 +992,7 @@
   "92WITgnNZU0": {
    "titulo": "Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1000,7 +1000,7 @@
   "od9czhAHEag": {
    "titulo": "6 banderas, 6 países, 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1008,7 +1008,7 @@
   "EEIWeedA5Ec": {
    "titulo": "¿Y la capital de Eslovaquia? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1016,7 +1016,7 @@
   "z7K1RSFZtLo": {
    "titulo": "¿De qué país es esta bandera? 🌍 6 retos (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1024,7 +1024,7 @@
   "OBG5sZ2hDaE": {
    "titulo": "¿Sabes la capital de Botsuana? 🌍 6 capitales #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1032,7 +1032,7 @@
   "SQx_V13ptiw": {
    "titulo": "Banderas de Norteamérica y el Caribe 🌍 ¿Cuántas reconoces? #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1040,15 +1040,15 @@
   "WmiecxQ8_LI": {
    "titulo": "¿Capital de Trinidad y Tobago? 🤔 Tienes 3 segundos #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 7,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "tOqI1QGoa8I": {
    "titulo": "¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1056,14 +1056,14 @@
   "EAddXaNiuc8": {
    "titulo": "Capitales: ¿llegas hasta Bután? 🏁 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "WP7zKgf0kZs": {
    "titulo": "¿Cuántas banderas del mundo conoces? 🚩 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1071,8 +1071,8 @@
   },
   "FVUkdYWAseU": {
    "titulo": "Especial Sudamérica: ¿sabes la capital de Surinam? 🤔 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
