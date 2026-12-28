@@ -172,3 +172,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Examen de geografía: capitales del mundo 📝 #shorts → https://youtube.com/shorts/ueS531AR7qc (público el 2026-12-28T02:30:00.000Z UTC)
 - Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? #shorts → https://youtube.com/shorts/fB2boJ_e0wY (público el 2026-12-28T13:30:00.000Z UTC)
 - ¿Capital de Mongolia? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/TzNQCOZHjg0 (público el 2026-12-28T16:30:00.000Z UTC)
+
+### 2026-12-28 20:08 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52368098215)
+- Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts → https://youtube.com/shorts/xHjYsiMxGVM (público el 2026-12-28T22:30:00.000Z UTC)
+- Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts → https://youtube.com/shorts/ng6IEADnJoU (público el 2026-12-29T00:30:00.000Z UTC)
+- Si aciertas las 6 banderas, sabes mucho 🧠 #shorts → https://youtube.com/shorts/X5b33v4Kut4 (público el 2026-12-29T02:30:00.000Z UTC)
+- ¿Sabes la capital de Mauritania? 🌍 6 capitales #shorts → https://youtube.com/shorts/3AU0ta6HF1o (público el 2026-12-29T13:30:00.000Z UTC)
+- ¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos (sin opciones) #shorts → https://youtube.com/shorts/z7tKpS_LiGc (público el 2026-12-29T16:30:00.000Z UTC)
+- De Perú a Baréin: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/p9gBUOmUtoU (público el 2026-12-29T19:30:00.000Z UTC)
