@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T20:39:17Z",
+ "leido": "2026-12-28T01:41:10Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46365,
-  "videos": 97
+  "videos": 99
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1106,
+   "vistas": 1113,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -1048,7 +1048,7 @@
   "tOqI1QGoa8I": {
    "titulo": "¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1056,7 +1056,7 @@
   "EAddXaNiuc8": {
    "titulo": "Capitales: ¿llegas hasta Bután? 🏁 #shorts",
    "visible": "public",
-   "vistas": 23,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1103,7 +1103,7 @@
   },
   "QXiCjSXRij4": {
    "titulo": "¿Sabes la capital de Uzbekistán? 🌍 6 capitales #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1111,7 +1111,7 @@
   },
   "dJRfLdoIhNs": {
    "titulo": "Reto Norteamérica y el Caribe: 6 banderas en 3 segundos ⏱️ (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
