@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-28T02:07:09Z",
+ "leido": "2026-12-28T12:24:00Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
-  "vistas": 46365,
-  "videos": 99
+  "vistas": 46413,
+  "videos": 100
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -193,7 +193,7 @@
   "b3cTmUYvm64": {
    "titulo": "¿Sabes la capital de San Cristóbal y Nieves? 🌍 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1304,
+   "vistas": 1305,
    "likes": 8,
    "comentarios": 3,
    "ultimos": [
@@ -318,7 +318,7 @@
   "cIzojDi77gE": {
    "titulo": "Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 1128,
+   "vistas": 1130,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1113,
+   "vistas": 1117,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -631,7 +631,7 @@
   "BeOCOV3_63Y": {
    "titulo": "La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 997,
+   "vistas": 999,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -842,7 +842,7 @@
   "PhspqSw-l8o": {
    "titulo": "Reto África: 6 banderas en 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 1017,
+   "vistas": 1018,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -1096,7 +1096,7 @@
   "D7XstA8FUE0": {
    "titulo": "¿Ojo de experto? Adivina las banderas 👀 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1119,8 +1119,8 @@
   },
   "ueS531AR7qc": {
    "titulo": "Examen de geografía: capitales del mundo 📝 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
