@@ -180,3 +180,9 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Sabes la capital de Mauritania? 🌍 6 capitales #shorts → https://youtube.com/shorts/3AU0ta6HF1o (público el 2026-12-29T13:30:00.000Z UTC)
 - ¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos (sin opciones) #shorts → https://youtube.com/shorts/z7tKpS_LiGc (público el 2026-12-29T16:30:00.000Z UTC)
 - De Perú a Baréin: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/p9gBUOmUtoU (público el 2026-12-29T19:30:00.000Z UTC)
+
+### 2026-12-29 00:52 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52414279966)
+- Banderas de Asia 🌍 ¿Cuántas reconoces? #shorts → https://youtube.com/shorts/QA72q9EamY8 (público el 2026-12-29T22:30:00.000Z UTC)
+- Capitales: ¿llegas hasta Tonga? 🏁 #shorts → https://youtube.com/shorts/Nti8ZfRQzJE (público el 2026-12-30T00:30:00.000Z UTC)
+- Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts → https://youtube.com/shorts/gGAKJ6pbkY4 (público el 2026-12-30T02:30:00.000Z UTC)
+- Casi nadie sabe la capital de Sri Lanka 🤯 #shorts → https://youtube.com/shorts/5Ks8IudF1uc (público el 2026-12-30T13:30:00.000Z UTC)
