@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-28T23:21:01Z",
+ "leido": "2026-12-29T07:39:15Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
-  "vistas": 46425,
-  "videos": 103
+  "vistas": 46438,
+  "videos": 105
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -54,7 +54,7 @@
   "AAQOIZwuUIY": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? #shorts",
    "visible": "public",
-   "vistas": 1425,
+   "vistas": 1426,
    "likes": 15,
    "comentarios": 6,
    "ultimos": [
@@ -494,7 +494,7 @@
   "bixACtvQowc": {
    "titulo": "¿Y la capital de Bielorrusia? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 1007,
+   "vistas": 1008,
    "likes": 15,
    "comentarios": 2,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1120,
+   "vistas": 1123,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -876,7 +876,7 @@
   "5jn27jS6SSg": {
    "titulo": "¿Y la capital de Jamaica? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1120,7 +1120,7 @@
   "ueS531AR7qc": {
    "titulo": "Examen de geografía: capitales del mundo 📝 #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1151,15 +1151,15 @@
   },
   "ng6IEADnJoU": {
    "titulo": "Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "X5b33v4Kut4": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1183,6 +1183,38 @@
   },
   "p9gBUOmUtoU": {
    "titulo": "De Perú a Baréin: ¿sabes sus capitales? 🌎 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "QA72q9EamY8": {
+   "titulo": "Banderas de Asia 🌍 ¿Cuántas reconoces? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Nti8ZfRQzJE": {
+   "titulo": "Capitales: ¿llegas hasta Tonga? 🏁 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "gGAKJ6pbkY4": {
+   "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "5Ks8IudF1uc": {
+   "titulo": "Casi nadie sabe la capital de Sri Lanka 🤯 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
