@@ -195,3 +195,7 @@ Libreta de países usados: `quiz/estado-bot.json`.
 
 ### 2026-12-29 19:02 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52589318086)
 - (nada subido)
+
+### 2026-12-29 22:06 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52620711896)
+- Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts → https://youtube.com/shorts/x82NKGbWgJY (público el 2026-12-30T16:30:00.000Z UTC)
+- ¿Conoces las capitales de Sudamérica? 🗺️ #shorts → https://youtube.com/shorts/4EHQJa-bmGU (público el 2026-12-30T19:30:00.000Z UTC)
