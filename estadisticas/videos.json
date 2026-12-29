@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T08:18:18Z",
+ "leido": "2026-12-29T17:31:38Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
-  "vistas": 46438,
-  "videos": 105
+  "vistas": 46456,
+  "videos": 107
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -350,7 +350,7 @@
   "Vn0HjCdHra0": {
    "titulo": "¿Sabes la capital de Mauritania? 🌍 6 capitales #shorts",
    "visible": "public",
-   "vistas": 73,
+   "vistas": 74,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -382,7 +382,7 @@
   "GD7fwGWU_ns": {
    "titulo": "Casi nadie sabe la capital de Cabo Verde 🤯 #shorts",
    "visible": "public",
-   "vistas": 17,
+   "vistas": 18,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1123,
+   "vistas": 1125,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -699,7 +699,7 @@
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? #shorts",
    "visible": "public",
    "vistas": 1610,
-   "likes": 23,
+   "likes": 22,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1144,7 +1144,7 @@
   "xHjYsiMxGVM": {
    "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1167,7 +1167,7 @@
   },
   "3AU0ta6HF1o": {
    "titulo": "¿Sabes la capital de Mauritania? 🌍 6 capitales #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1175,7 +1175,7 @@
   },
   "z7tKpS_LiGc": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
