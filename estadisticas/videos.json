@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T17:57:12Z",
+ "leido": "2026-12-29T23:54:57Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46456,
-  "videos": 107
+  "videos": 109
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -318,7 +318,7 @@
   "cIzojDi77gE": {
    "titulo": "Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 1130,
+   "vistas": 1131,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1072,
+   "vistas": 1073,
    "likes": 13,
    "comentarios": 4,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1125,
+   "vistas": 1131,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -690,7 +690,7 @@
   "hbb62O51Vo4": {
    "titulo": "¿Y la capital de Indonesia? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1144,7 +1144,7 @@
   "xHjYsiMxGVM": {
    "titulo": "Examen de banderas 📝 ¿Apruebas? (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1160,7 +1160,7 @@
   "X5b33v4Kut4": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1183,7 +1183,7 @@
   },
   "p9gBUOmUtoU": {
    "titulo": "De Perú a Baréin: ¿sabes sus capitales? 🌎 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1191,7 +1191,7 @@
   },
   "QA72q9EamY8": {
    "titulo": "Banderas de Asia 🌍 ¿Cuántas reconoces? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1215,6 +1215,22 @@
   },
   "5Ks8IudF1uc": {
    "titulo": "Casi nadie sabe la capital de Sri Lanka 🤯 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "x82NKGbWgJY": {
+   "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "4EHQJa-bmGU": {
+   "titulo": "¿Conoces las capitales de Sudamérica? 🗺️ #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
