@@ -186,3 +186,6 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Capitales: ¿llegas hasta Tonga? 🏁 #shorts → https://youtube.com/shorts/Nti8ZfRQzJE (público el 2026-12-30T00:30:00.000Z UTC)
 - Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts → https://youtube.com/shorts/gGAKJ6pbkY4 (público el 2026-12-30T02:30:00.000Z UTC)
 - Casi nadie sabe la capital de Sri Lanka 🤯 #shorts → https://youtube.com/shorts/5Ks8IudF1uc (público el 2026-12-30T13:30:00.000Z UTC)
+
+### 2026-12-29 02:55 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52434307882)
+- (nada subido)
