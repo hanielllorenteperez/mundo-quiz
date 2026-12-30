@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T23:54:57Z",
+ "leido": "2026-12-30T00:35:42Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46456,
-  "videos": 109
+  "videos": 110
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1131,
+   "vistas": 1125,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -1199,7 +1199,7 @@
   },
   "Nti8ZfRQzJE": {
    "titulo": "Capitales: ¿llegas hasta Tonga? 🏁 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
