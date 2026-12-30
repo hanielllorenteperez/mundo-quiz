@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T07:53:05Z",
+ "leido": "2026-12-30T17:16:42Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
-  "vistas": 46456,
-  "videos": 111
+  "vistas": 46496,
+  "videos": 113
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -1192,7 +1192,7 @@
   "QA72q9EamY8": {
    "titulo": "Banderas de Asia 🌍 ¿Cuántas reconoces? #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1208,7 +1208,7 @@
   "gGAKJ6pbkY4": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 5,
    "likes": 1,
    "comentarios": 1,
    "ultimos": [
@@ -1225,7 +1225,7 @@
   },
   "5Ks8IudF1uc": {
    "titulo": "Casi nadie sabe la capital de Sri Lanka 🤯 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1233,7 +1233,7 @@
   },
   "x82NKGbWgJY": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
