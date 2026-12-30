@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T17:40:06Z",
+ "leido": "2026-12-30T23:59:45Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46496,
-  "videos": 113
+  "videos": 115
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -382,7 +382,7 @@
   "GD7fwGWU_ns": {
    "titulo": "Casi nadie sabe la capital de Cabo Verde 🤯 #shorts",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 17,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -398,7 +398,7 @@
   "-BxysdetwlE": {
    "titulo": "Capitales de Asia 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 1073,
+   "vistas": 1074,
    "likes": 13,
    "comentarios": 4,
    "ultimos": [
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1133,
+   "vistas": 1135,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -992,7 +992,7 @@
   "92WITgnNZU0": {
    "titulo": "Capitales de Norteamérica y el Caribe 🌍 ¿Cuántas te sabes? #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1128,7 +1128,7 @@
   "fB2boJ_e0wY": {
    "titulo": "Adivina la bandera en 3 segundos 🏳️ ¿Llegas a la última? #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1192,7 +1192,7 @@
   "QA72q9EamY8": {
    "titulo": "Banderas de Asia 🌍 ¿Cuántas reconoces? #shorts",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1208,9 +1208,9 @@
   "gGAKJ6pbkY4": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 7,
    "likes": 1,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@NildaAvendaño-b5t",
@@ -1218,8 +1218,8 @@
      "likes": 0,
      "fecha": "2026-12-30T03:10:33Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Qué bien, 6 aciertos! 🌟"
     }
    ]
   },
@@ -1241,7 +1241,7 @@
   },
   "4EHQJa-bmGU": {
    "titulo": "¿Conoces las capitales de Sudamérica? 🗺️ #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1249,7 +1249,7 @@
   },
   "3pdjIn37Fds": {
    "titulo": "La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
