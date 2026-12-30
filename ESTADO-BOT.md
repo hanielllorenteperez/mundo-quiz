@@ -199,3 +199,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 ### 2026-12-29 22:06 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52620711896)
 - Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts → https://youtube.com/shorts/x82NKGbWgJY (público el 2026-12-30T16:30:00.000Z UTC)
 - ¿Conoces las capitales de Sudamérica? 🗺️ #shorts → https://youtube.com/shorts/4EHQJa-bmGU (público el 2026-12-30T19:30:00.000Z UTC)
+
+### 2026-12-30 01:53 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52650250386)
+- La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts → https://youtube.com/shorts/3pdjIn37Fds (público el 2026-12-30T22:30:00.000Z UTC)
+- ¿Sabes la capital de Gambia? 🌍 6 capitales #shorts → https://youtube.com/shorts/KvU6I0reO-I (público el 2026-12-31T00:30:00.000Z UTC)
+- ¿De qué país es esta bandera? 🌍 6 retos #shorts → https://youtube.com/shorts/_s5eK1ZxPVM (público el 2026-12-31T02:30:00.000Z UTC)
+- ¿Capital de Azerbaiyán? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/J7r_Dmi1XBw (público el 2026-12-31T13:30:00.000Z UTC)
+- Especial Europa: adivina la bandera 🗺️ (sin opciones) #shorts → https://youtube.com/shorts/ghpTATh6dgc (público el 2026-12-31T16:30:00.000Z UTC)
+- ¿Capital de Malta? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/fWgIOznWfSQ (público el 2026-12-31T19:30:00.000Z UTC)
