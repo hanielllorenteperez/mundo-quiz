@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T00:35:42Z",
+ "leido": "2026-12-30T07:13:58Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46456,
-  "videos": 110
+  "videos": 111
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -19,7 +19,7 @@
   "0G73QlvRF2M": {
    "titulo": "¿Reconoces estas 6 banderas? 🌍 Reto de 3 segundos #shorts",
    "visible": "public",
-   "vistas": 1686,
+   "vistas": 1687,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -350,7 +350,7 @@
   "Vn0HjCdHra0": {
    "titulo": "¿Sabes la capital de Mauritania? 🌍 6 capitales #shorts",
    "visible": "public",
-   "vistas": 74,
+   "vistas": 75,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1125,
+   "vistas": 1133,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -607,7 +607,7 @@
   "Cq3kH0HMLzE": {
    "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 #shorts",
    "visible": "public",
-   "vistas": 17,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -754,7 +754,7 @@
   "beSzJ5GsDhQ": {
    "titulo": "Especial Sudamérica: ¿sabes la capital de Guyana? 🤔 #shorts",
    "visible": "public",
-   "vistas": 1089,
+   "vistas": 1091,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -1152,7 +1152,7 @@
   "ng6IEADnJoU": {
    "titulo": "Reto Sudamérica: 6 capitales en 3 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1160,7 +1160,7 @@
   "X5b33v4Kut4": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1184,7 +1184,7 @@
   "p9gBUOmUtoU": {
    "titulo": "De Perú a Baréin: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1192,7 +1192,7 @@
   "QA72q9EamY8": {
    "titulo": "Banderas de Asia 🌍 ¿Cuántas reconoces? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1207,11 +1207,21 @@
   },
   "gGAKJ6pbkY4": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 3,
+   "likes": 1,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@NildaAvendaño-b5t",
+     "texto": "Acerté 6",
+     "likes": 0,
+     "fecha": "2026-12-30T03:10:33Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "5Ks8IudF1uc": {
    "titulo": "Casi nadie sabe la capital de Sri Lanka 🤯 #shorts",
@@ -1231,6 +1241,54 @@
   },
   "4EHQJa-bmGU": {
    "titulo": "¿Conoces las capitales de Sudamérica? 🗺️ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "3pdjIn37Fds": {
+   "titulo": "La última bandera casi nadie la sabe 🤯 (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "KvU6I0reO-I": {
+   "titulo": "¿Sabes la capital de Gambia? 🌍 6 capitales #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "_s5eK1ZxPVM": {
+   "titulo": "¿De qué país es esta bandera? 🌍 6 retos #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "J7r_Dmi1XBw": {
+   "titulo": "¿Capital de Azerbaiyán? 🤔 Tienes 3 segundos #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "ghpTATh6dgc": {
+   "titulo": "Especial Europa: adivina la bandera 🗺️ (sin opciones) #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "fWgIOznWfSQ": {
+   "titulo": "¿Capital de Malta? 🤔 Tienes 3 segundos #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
