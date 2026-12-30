@@ -1,6 +1,22 @@
 {
- "leido": "2026-12-30 02:01 UTC",
+ "leido": "2026-12-30 18:33 UTC",
  "max_respuestas_hoy": 20,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "gGAKJ6pbkY4": {
+   "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts",
+   "descripcion": "Deja tu puntuación del 0 al 6 👇\n\nRespuestas:\n1. Japón → Tokio\n2. Corea del Sur → Seúl\n3. Arabia Saudí → Riad\n4. Omán → Mascate\n5. Baréin → Manama\n6. Tayikistán → Dusambé\n\n#banderas #geografia #quiz #shorts\n\nMúsica: «Investigations» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nBanderas: flag-icons (MIT). Mapa: Natural Earth (dominio público)."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "UgxQwtR81OY_Q2XeSdx4AaABAg",
+   "video": "gGAKJ6pbkY4",
+   "autor": "@NildaAvendaño-b5t",
+   "texto": "Acerté 6",
+   "me_gusta": 0,
+   "fecha": "2026-12-30T03:10:33Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 (sin opciones) #shorts"
+  }
+ ]
 }
