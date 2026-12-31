@@ -207,3 +207,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - ¿Capital de Azerbaiyán? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/J7r_Dmi1XBw (público el 2026-12-31T13:30:00.000Z UTC)
 - Especial Europa: adivina la bandera 🗺️ (sin opciones) #shorts → https://youtube.com/shorts/ghpTATh6dgc (público el 2026-12-31T16:30:00.000Z UTC)
 - ¿Capital de Malta? 🤔 Tienes 3 segundos #shorts → https://youtube.com/shorts/fWgIOznWfSQ (público el 2026-12-31T19:30:00.000Z UTC)
+
+### 2026-12-31 01:35 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/52872224669)
+- Si aciertas las 6 banderas, sabes mucho 🧠 #shorts → https://youtube.com/shorts/BjYYuTfwVTk (público el 2026-12-31T22:30:00.000Z UTC)
+- De Francia a Tonga: ¿sabes sus capitales? 🌎 #shorts → https://youtube.com/shorts/pY_lKJQvfhk (público el 2027-01-01T00:30:00.000Z UTC)
+- ¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts → https://youtube.com/shorts/aDFI1FW3X9A (público el 2027-01-01T02:30:00.000Z UTC)
+- Capitales de Europa 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/O0opUr6jxU8 (público el 2027-01-01T13:30:00.000Z UTC)
+- Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts → https://youtube.com/shorts/v6UO2iKygaw (público el 2027-01-01T16:30:00.000Z UTC)
+- ¿Cuántas capitales del mundo te sabes? 🌍 #shorts → https://youtube.com/shorts/h2vlwEYEI7c (público el 2027-01-01T19:30:00.000Z UTC)
