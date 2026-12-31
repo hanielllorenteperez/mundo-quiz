@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-31T07:56:07Z",
+ "leido": "2026-12-31T17:29:50Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
-  "vistas": 46496,
-  "videos": 117
+  "vistas": 46514,
+  "videos": 119
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -706,7 +706,7 @@
   "bVvY5VIxScM": {
    "titulo": "Capitales: ¿llegas hasta Costa de Marfil? 🏁 #shorts",
    "visible": "public",
-   "vistas": 1173,
+   "vistas": 1174,
    "likes": 24,
    "comentarios": 0,
    "ultimos": []
@@ -1234,7 +1234,7 @@
   "x82NKGbWgJY": {
    "titulo": "Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1266,14 +1266,14 @@
   "_s5eK1ZxPVM": {
    "titulo": "¿De qué país es esta bandera? 🌍 6 retos #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "J7r_Dmi1XBw": {
    "titulo": "¿Capital de Azerbaiyán? 🤔 Tienes 3 segundos #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1281,7 +1281,7 @@
   },
   "ghpTATh6dgc": {
    "titulo": "Especial Europa: adivina la bandera 🗺️ (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
