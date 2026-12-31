@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-31T17:52:24Z",
+ "leido": "2026-12-31T23:53:14Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46514,
-  "videos": 119
+  "videos": 121
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1135,
+   "vistas": 1137,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -722,7 +722,7 @@
   "-gpoukT6c40": {
    "titulo": "De China a Gambia: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 10,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -918,7 +918,7 @@
   "DAQ4HGi7_Aw": {
    "titulo": "De Reino Unido a Moldavia: ¿sabes sus capitales? 🌎 #shorts",
    "visible": "public",
-   "vistas": 892,
+   "vistas": 893,
    "likes": 11,
    "comentarios": 2,
    "ultimos": [
@@ -1226,7 +1226,7 @@
   "5Ks8IudF1uc": {
    "titulo": "Casi nadie sabe la capital de Sri Lanka 🤯 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1266,7 +1266,7 @@
   "_s5eK1ZxPVM": {
    "titulo": "¿De qué país es esta bandera? 🌍 6 retos #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1289,7 +1289,7 @@
   },
   "fWgIOznWfSQ": {
    "titulo": "¿Capital de Malta? 🤔 Tienes 3 segundos #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1297,7 +1297,7 @@
   },
   "BjYYuTfwVTk": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
