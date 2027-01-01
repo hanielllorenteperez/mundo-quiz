@@ -215,3 +215,11 @@ Libreta de países usados: `quiz/estado-bot.json`.
 - Capitales de Europa 🌍 ¿Cuántas te sabes? #shorts → https://youtube.com/shorts/O0opUr6jxU8 (público el 2027-01-01T13:30:00.000Z UTC)
 - Banderas que confunden 🏳️ ¿Cuántas sabes? #shorts → https://youtube.com/shorts/v6UO2iKygaw (público el 2027-01-01T16:30:00.000Z UTC)
 - ¿Cuántas capitales del mundo te sabes? 🌍 #shorts → https://youtube.com/shorts/h2vlwEYEI7c (público el 2027-01-01T19:30:00.000Z UTC)
+
+### 2027-01-01 01:45 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/mundo-quiz/actions/runs/53065521221)
+- Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? (sin opciones) #shorts → https://youtube.com/shorts/dRguuv8SWso (público el 2027-01-01T22:30:00.000Z UTC)
+- ¿Sabes la capital de Santa Lucía? 🌍 6 capitales #shorts → https://youtube.com/shorts/agfbxoa5fPs (público el 2027-01-02T00:30:00.000Z UTC)
+- Reto Sudamérica: 6 banderas en 3 segundos ⏱️ #shorts → https://youtube.com/shorts/DXwRS0CQhbE (público el 2027-01-02T02:30:00.000Z UTC)
+- 6 capitales, 3 segundos cada una ⏱️ #shorts → https://youtube.com/shorts/0dewc2wUFAA (público el 2027-01-02T13:30:00.000Z UTC)
+- Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? (sin opciones) #shorts → https://youtube.com/shorts/qTJqxKjtAGE (público el 2027-01-02T16:30:00.000Z UTC)
+- Quiz de capitales: de FÁCIL a IMPOSIBLE 🌍 ¿Cuántas aciertas? #shorts → https://youtube.com/shorts/Eyn6q-E7K9U (público el 2027-01-02T19:30:00.000Z UTC)
