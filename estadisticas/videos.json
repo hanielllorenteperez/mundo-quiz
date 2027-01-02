@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-01T18:10:58Z",
+ "leido": "2027-01-02T00:07:15Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46529,
-  "videos": 125
+  "videos": 127
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1137,
+   "vistas": 1138,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -754,7 +754,7 @@
   "beSzJ5GsDhQ": {
    "titulo": "Especial Sudamérica: ¿sabes la capital de Guyana? 🤔 #shorts",
    "visible": "public",
-   "vistas": 1091,
+   "vistas": 1092,
    "likes": 13,
    "comentarios": 2,
    "ultimos": [
@@ -876,7 +876,7 @@
   "5jn27jS6SSg": {
    "titulo": "¿Y la capital de Jamaica? 🗺️ Reto de geografía #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1298,7 +1298,7 @@
   "BjYYuTfwVTk": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1314,7 +1314,7 @@
   "aDFI1FW3X9A": {
    "titulo": "¿Cuántas banderas del mundo conoces? 🚩 (sin opciones) #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1337,7 +1337,7 @@
   },
   "h2vlwEYEI7c": {
    "titulo": "¿Cuántas capitales del mundo te sabes? 🌍 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1345,7 +1345,7 @@
   },
   "dRguuv8SWso": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
