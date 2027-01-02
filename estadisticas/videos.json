@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-02T07:42:30Z",
+ "leido": "2027-01-02T16:34:10Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46536,
-  "videos": 129
+  "videos": 131
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -1369,7 +1369,7 @@
   },
   "0dewc2wUFAA": {
    "titulo": "6 capitales, 3 segundos cada una ⏱️ #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1377,7 +1377,7 @@
   },
   "qTJqxKjtAGE": {
    "titulo": "Quiz de banderas: de FÁCIL a IMPOSIBLE 🏳️ ¿Cuántas aciertas? (sin opciones) #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
