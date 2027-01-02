@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-02T00:07:15Z",
+ "leido": "2027-01-02T00:41:22Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
   "vistas": 46529,
-  "videos": 127
+  "videos": 128
  },
  "videos": {
   "A0VOdvIPFrs": {
@@ -1353,7 +1353,7 @@
   },
   "agfbxoa5fPs": {
    "titulo": "¿Sabes la capital de Santa Lucía? 🌍 6 capitales #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
