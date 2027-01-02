@@ -1,10 +1,10 @@
 {
- "leido": "2027-01-02T07:04:16Z",
+ "leido": "2027-01-02T07:42:30Z",
  "canal": {
   "nombre": "Mundo Quiz",
   "suscriptores": 69,
   "suscriptores_ocultos": false,
-  "vistas": 46529,
+  "vistas": 46536,
   "videos": 129
  },
  "videos": {
@@ -512,7 +512,7 @@
   "JXaYQmZfRKI": {
    "titulo": "Si aciertas las 6 banderas, sabes mucho 🧠 #shorts",
    "visible": "public",
-   "vistas": 1138,
+   "vistas": 1140,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
